@@ -1,5 +1,3 @@
-# Emerging Citizens
-___
 #### Emerging Citizens is a suite of digital multiplayer games that teaches students how to critique and create civic media.  
 
 This digital platform will be modular, allowing for self contained experiences to be built and integrated into the project. 
