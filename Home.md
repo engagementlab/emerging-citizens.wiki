@@ -9,7 +9,7 @@ This digital platform will be modular, allowing for self contained experiences t
 ## Game List
 Because Emerging Citizens is composed of self contained digital games, below is a list of all games and their descriptions. Clicking on the title of the game will take you to the game design document for each self contained game. 
 
-##### Wait, Wait, Don't Tell MEME
+##### [Wait, Wait, Don't Tell MEME](https://github.com/jpailthorpe/emerging-citizens/wiki/Wait,-Wait,-Don't-Tell-MEME)
 
 ##### Hash Tag
 
