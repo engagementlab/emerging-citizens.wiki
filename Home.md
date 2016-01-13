@@ -4,7 +4,7 @@ Emerging Citizens is a suite of digital multiplayer games that teaches students 
 
 This digital platform will be modular, allowing for self contained experiences to be built and integrated into project. 
 
-## Technology and connectivity
+## Technology and Connectivity
 
 ## Game List
 Because Emerging Citizens is composed of self contained digital games, below is a list of all games and their descriptions. Clicking on the title of the game will take you to the game design document for each self contained game. 
