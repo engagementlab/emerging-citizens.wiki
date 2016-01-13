@@ -14,7 +14,6 @@ Because Emerging Citizens is composed of self contained digital games, below is 
 ##### Hash Tag
 
 ##### The Ultimate Masters of the Internet
-Based on a loose combination of "Spaceteam" and "Keep Talking and Nobody Explodes", Masters of the Internet tasks a team will quickly answering questions using fast paced internet research techniques. If a team gets a question wrong, they get a strike. Three strikes and the team loses. If a question does not get answered before the question timer runs out, the game also ends. The team who lasts the longest in the hot seat becomes the Masters of the Internet. This game relies on frantic, fast paced team communication and research techniques to drive play. Potential ways to engage non-active players would be to pull them into the game by either throwing off the researchers or helping them succeed. 
-
+> Based on a loose combination of "Spaceteam" and "Keep Talking and Nobody Explodes", Masters of the Internet tasks a team will quickly answering questions using fast paced internet research techniques. If a team gets a question wrong, they get a strike. Three strikes and the team loses. If a question does not get answered before the question timer runs out, the game also ends. The team who lasts the longest in the hot seat becomes the Masters of the Internet. This game relies on frantic, fast paced team communication and research techniques to drive play. Potential ways to engage non-active players would be to pull them into the game by either throwing off the researchers or helping them succeed. 
 Inspiration for this idea can be found [here](https://github.com/jpailthorpe/emerging-citizens/wiki/Wait,-Wait,-Don't-Tell-MEME)
 
