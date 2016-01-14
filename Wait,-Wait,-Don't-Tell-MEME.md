@@ -1,4 +1,3 @@
-## Game Concept 
 Based on the popular NPR game show Wait, Wait Don't Tell Me, Wait, Wait Don't Tell MEME is a investigative bluffing game that teaches players how to quickly fact check image based viral content. 
 
 ## Setup
