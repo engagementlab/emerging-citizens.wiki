@@ -1,7 +1,13 @@
-Wait, Wait Don't Tell MEME is a bluffing game based on NPR's Wait, Wait Don't Tell Me. Players are given an image and a line of text  
+# Game Concept 
+Based on the popular NPR game show Wait, Wait Don't Tell Me, Wait, Wait Don't Tell MEME is a investigative bluffing game that teaches players how to quickly fact check image based viral content. 
 
-There are many games in the WWDTM game show. Below is a list of each game in order to help give context and ideas 
+## Setup
 
-**Who's Bill this time** tasks a contestant with identifying the context/answer to a quote from a current news headline. The player wins by getting two out of three answers correct. 
+## Learning Goals 
+
+## Game Development Progress 
+
+#### Questions and Ideas
+Should there be a way to have individual voting? Either on the side or as a bonus thing. Whenever there are team votes there is always going to be disagreement. It might be cool to have a side challenge of seeing who can individually guess the most correct and perhaps win a prize for it? 
 
 
