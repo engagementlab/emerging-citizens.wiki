@@ -1,4 +1,4 @@
-## Game Concept 
+Hash Tag You’re It is a fun bluffing game where players need to use convincing rhetorical language to craft tweets using real hashtag campaigns.
 
 ## Setup 
 
