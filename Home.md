@@ -36,3 +36,12 @@ Afterwards, all the videos can be posted to twitter with #CitizenZ
 
 **Media Agenda Telephone**
 Player makes a video, player 2 remixes that video however they want, adding text, changes cuts, adding cuts, etc. The remixed video then moves onto another player, who then remixes it in anyway they want, and moves from player to player until it is seemingly no longer recognizable from the initial version. 
+
+**Meme Telephone**
+Players are divided into two teams, each of which is given a different news article. Only one person on each team is allowed to actually see the original article, and players may not speak to one another. Using a meme/tweet, the player must convey the article to the next person on their team, who must create their own meme/tweet to continue communication down the line. Once the last player in one line has received a meme from the second-to-last, PLAY STOPS. The faster team exchanges all of their memes with the memes that the other team managed to create, with each stack shuffled out of sequence. Team members may then communicate with each other, and must try to reassemble the other team’s sequence of memes, in order to figure out the original article. The first team to correctly do each, wins.
+ 
+**Twine/Branching Narrative Exercise**
+Players divide into small groups, each sharing a general story prompt (e.g. “A young person discovers something surprising”). Each group will collaboratively create a short story with a traditional linear narrative based on the prompt. After discussing how to expand their story further, each team will use Twine to generate a brief branching story based on their original narrative. 
+
+**Profiles**
+Some of the games possibly involve matching rhetorical statements/media to generalized characters, to highlight different factors that affect news literacy or participation in digital culture. Variables such as economic stability, amount of free time, or digital access/literacy influence how media is consumed and created online. 
