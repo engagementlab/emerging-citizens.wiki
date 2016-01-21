@@ -17,37 +17,36 @@ We have setup the materials for a paper prototype playtest and will be playing t
 * 1 pen
 * At least 4 players
 
-Play:
+**Play:**
 
-Round 1:
+**Round 1:**
+> Select a “Team Captain”
+> Team captain sits in front of the board
+> Every other player turns away from the board and sits at their device
+> Game Master puts the timer in clear view of the Captain
+> Game Master deals out one card to the first 4 slots of the board
+> Team Captain gets 30 seconds to look at the cards
+> After the 30 seconds are up, Team Captain directs their teammates to look up answers on the Internet.
+> The Game Master continually times 30 second intervals. Whenever 30 seconds are up, Game Master removes one card from the board and replaces it with a new one.
+> Unanswered question cards become STRIKES. See below.
+> Begin with the leftmost card and work right, moving the timer along so the captain knows which card is about to vanish.
+> Team Captain can enter an answer at any time by writing it down on a post it and sticking the post it to a card.
+> When this happens, that card is set aside and replaced with a new card
+> Game Master checks answers in real time.
+> Whenever a card is removed for time or answered incorrectly, it becomes a STRIKE
+> If the team has 3 strikes, the round ends and the team loses.
+> The team clears Round 1 when they get 5 correct answers.
+> Reset strikes at the end of the round.
 
-Select a “Team Captain”
-Team captain sits in front of the board
-Every other player turns away from the board and sits at their device
-Game Master puts the timer in clear view of the Captain
-Game Master deals out one card to the first 4 slots of the board
-Team Captain gets 30 seconds to look at the cards
-After the 30 seconds are up, Team Captain directs their teammates to look up answers on the Internet.
-The Game Master continually times 30 second intervals. Whenever 30 seconds are up, Game Master removes one card from the board and replaces it with a new one.
-Unanswered question cards become STRIKES. See below.
-Begin with the leftmost card and work right, moving the timer along so the captain knows which card is about to vanish.
-Team Captain can enter an answer at any time by writing it down on a post it and sticking the post it to a card.
-When this happens, that card is set aside and replaced with a new card
-Game Master checks answers in real time.
-Whenever a card is removed for time or answered incorrectly, it becomes a STRIKE
-If the team has 3 strikes, the round ends and the team loses.
-The team clears Round 1 when they get 5 correct answers.
-Reset strikes at the end of the round.
+**Round 2:**
+> Same as round 1, but with a new team captain.
+> Need 6 correct answers to move to Round 3
 
-Round 2:
-Same as round 1, but with a new team captain.
-Need 6 correct answers to move to Round 3
+**Round 3:**
+> Same as round 2, but with a new team captain
+> Use 5 cars instead of 4
+> Need 6 correct answers
 
-Round 3:
-Same as round 2, but with a new team captain
-Use 5 cars instead of 4
-Need 6 correct answers
-
-Round 4:
-Same as round 3, but with a new team captain
-Need 7 correct answers to win the game
+**Round 4:**
+> Same as round 3, but with a new team captain
+> Need 7 correct answers to win the game
