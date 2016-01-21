@@ -4,7 +4,7 @@ Hash Tag You’re It is a fun bluffing game where players need to use convincing
 this bluffing game will help students learn more about real hashtag campaigns(their context, structure, and purpose) and how to rhetorically craft a 140 character limiting statement that is affective in conveying the message of the campaign purpose. 
 
 ## Game Development Progress
-**1/21/16: **
+**1/21/16**
 We have created the concept and structured out a way to paper prototype this version of Hash Tag You're it. We still need to work on the concrete learning goals and playtest to see where we need to improve the game. I also want to think about how this game can catalogue and archive the content generated in the game to live as a product, for both the real hashtags and the fake ones. Basically I want something to grow and live from the instanced play sessions. 
 
 ## Setup and Materials (paper prototype)
