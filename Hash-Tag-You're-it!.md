@@ -3,9 +3,41 @@ Hash Tag You’re It is a fun bluffing game where players need to use convincing
 ## Setup 
 
 ## Learning Goals 
+this bluffing game will help students learn more about real hashtag campaigns(their context, structure, and purpose) and how to rhetorically craft a 140 character limiting statement that is affective in conveying the message of the campaign purpose. 
 
 ## Game Development Progress
 
-#### Playtest Materials 
-> We have begun compiling hashtags to potentially use in this game. These are a sample of politically prominent hashtags that are begin used in the current moment. 
-"#YesAllWomen, #BlackLivesMatter, #GamerGate (or #StopGamerGate), #IfTheyGunnedMeDown, #WhyIStayed, #Kony2012, #BringBackOurGirls, #MyNYPD, #ICantBreathe, #WeAreHere, #Ferguson, #StandwithPP, #JusticeforTrayvon, #NotYourAsianSidekick"
+### Playtest Materials and Setup 
+**Materials:**
+* At least 5 cards with hashtags written on them.
+* 25 blank cards
+* 5 pens
+* Timer
+* 1 color-coded chip or pawn per player
+* At least 5 players
+
+**Setup:**
+> Give 5 blank cards to each player.
+> Give each player a color-coded chip or pawn.
+> Players are each dealt a random hashtag.
+> They then get 1 minute to write a tweet to go with that hashtag on a blank card.
+> Game master collects their tweets and sets them all aside.
+
+**Round 1:**
+Reveal one of the tweets at random. 
+Everyone writes down a hashtag they think goes with the tweet.
+The player who wrote the tweet pretends to write down a hashtag.
+After 30 seconds, Game Master collects all the hashtags
+The player who wrote the tweet gives the real hashtag to the game master.
+The game master then reveals all the hashtags and puts them under the tweet
+Everyone then places their chip or pawn next to the hashtag they think is real.
+
+**Scoring:**
+
+Players get 10 points if they guess the right hashtag
+Players get 5 points if someone guesses their made up hashtag
+The player who wrote the tweet gets 10 points as long as 1 player guesses their hashtag
+
+
+We have begun compiling hashtags to potentially use in this game. These are a sample of politically prominent hashtags that are begin used in the current moment. 
+> "#YesAllWomen, #BlackLivesMatter, #GamerGate (or #StopGamerGate), #IfTheyGunnedMeDown, #WhyIStayed, #Kony2012, #BringBackOurGirls, #MyNYPD, #ICantBreathe, #WeAreHere, #Ferguson, #StandwithPP, #JusticeforTrayvon, #NotYourAsianSidekick"
