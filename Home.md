@@ -13,7 +13,7 @@ This section details a loose milestone based timeline that coordinates design an
 ## Game List
 Because Emerging Citizens is composed of self contained digital games, below is a list of all games and their descriptions. Clicking on the title of the game will take you to the game design document for each self contained game. These are works in progress and only represent initial brainstorming. Our goal is to generate as many solid game concepts as possible, prototype/playtest them, and then iterate until they are solid enough to create digital prototypes. 
 
-[Click here for the playtest materials and setup](https://docs.google.com/document/d/1R5FMl9SUJuLkOXTi9aa-Dnb9OTDktV_BTQB9OsWHCi8/edit?usp=sharing)
+[Click here for the playtest materials and setup in google doc form. All this info is also in each respective game page](https://docs.google.com/document/d/1R5FMl9SUJuLkOXTi9aa-Dnb9OTDktV_BTQB9OsWHCi8/edit?usp=sharing)
 
 ### [Wait, Wait, Don't Tell MEME](https://github.com/jpailthorpe/emerging-citizens/wiki/Wait,-Wait,-Don't-Tell-MEME)
 > For 4-10 players   
