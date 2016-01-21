@@ -22,6 +22,7 @@ What if instead of the "did you know" memes, we use real political cartoons, and
 * Four 1-2 minute songs.
 * 1 laptop/internet enabled device per team
 * At least 4 players. Even number of players.
+**[Use this collection of MEMES](https://drive.google.com/open?id=0B2iJJeD7RJtgRlp1Zk9oSHZNNlU)**
 
 **Play:**
 > Break players into even teams.
