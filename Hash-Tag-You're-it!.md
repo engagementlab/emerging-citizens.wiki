@@ -15,6 +15,7 @@ this bluffing game will help students learn more about real hashtag campaigns(th
 * Timer
 * 1 color-coded chip or pawn per player
 * At least 5 players
+* collection of popular and real hashtags ("#YesAllWomen, #BlackLivesMatter, #GamerGate (or #StopGamerGate), #IfTheyGunnedMeDown, #WhyIStayed, #Kony2012, #BringBackOurGirls, #MyNYPD, #ICantBreathe, #WeAreHere, #Ferguson, #StandwithPP, #JusticeforTrayvon, #NotYourAsianSidekick")
 
 **Setup:**
 > Give 5 blank cards to each player.
@@ -39,5 +40,3 @@ this bluffing game will help students learn more about real hashtag campaigns(th
 > The player who wrote the tweet gets 10 points as long as 1 player guesses their hashtag
 
 
-We have begun compiling hashtags to potentially use in this game. These are a sample of politically prominent hashtags that are begin used in the current moment. 
-> "#YesAllWomen, #BlackLivesMatter, #GamerGate (or #StopGamerGate), #IfTheyGunnedMeDown, #WhyIStayed, #Kony2012, #BringBackOurGirls, #MyNYPD, #ICantBreathe, #WeAreHere, #Ferguson, #StandwithPP, #JusticeforTrayvon, #NotYourAsianSidekick"
