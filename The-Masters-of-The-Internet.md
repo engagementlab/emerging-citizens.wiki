@@ -50,3 +50,28 @@ We have setup the materials for a paper prototype playtest and will be playing t
 **Round 4:**
 > Same as round 3, but with a new team captain
 > Need 7 correct answers to win the game
+
+## Content Buckets
+For this game, we will need to generate some content for each instance. these "content buckets" are a starting point to work towards. 
+
+**Politics**
+Climate Change
+Access to Services (Housing, Healthcare, Education, Income Inequality)
+Race and Policing/Prison-Industrial-Complex
+
+**Society**
+Women’s Equality/Feminism
+Race and Culture
+LGBT Equality/Trans Visibility
+Gun Ownership/Culture
+
+**The Internet**
+Internet Geography (Major sites, orgs, subcultural shifts)  
+Internet History
+Internet Policy (Net Neutrality, P2P Networking, Digital Divide)
+
+**Advocacy**
+Major Orgs (Who are the NRA/HRC?)
+Internet Activism History (Arab Spring, Stop CISA Internet Blackout, BLM)
+
+Questions for each of these topics can be found [here](https://drive.google.com/open?id=0B2iJJeD7RJtgSzRfSVp6Ry1UR2c)
