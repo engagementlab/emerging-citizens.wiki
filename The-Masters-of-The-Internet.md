@@ -1,7 +1,7 @@
 Based on a loose combination of "Spaceteam" and "Keep Talking and Nobody Explodes", Masters of the Internet tasks a team with quickly answering questions using fast paced internet research techniques.
 
 ## Learning Goals 
-Master of the Internet will teach team collaboration skills within a research based project. Students will practice quick paced internet searching skills, fine tuning how quickly they can get information thats important to them with their own creative search terms. 
+Master of the Internet will teach online research skills as well as team collaboration skills in the context of research. Students will practice quick paced internet searching skills, fine tuning how quickly they can get information thats important to them with their own creative search terms. They will also judge the quality of sources, learn to drill down below the surface level to find answers, and test their reading comprehension in a digital world of often-conflicting information.
 
 ## Game Development Progress
 **1/21/16**
