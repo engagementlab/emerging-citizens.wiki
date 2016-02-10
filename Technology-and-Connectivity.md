@@ -21,7 +21,7 @@ Dev team can assume all UI/UX function has been meticulously wireframed and game
 **Phase 2:**      
  Creating an archive system that allows for classroom/session level content capture (all content created per play session) with that data being publicly view able by anyone navigating to the general web presence. 
 
-**Phase 3:** 
+**Phase 3:**
  Developing UI and web page for game (1) content data 
 
 **Phase 4:**  
