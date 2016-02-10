@@ -30,7 +30,7 @@ Developing (1-2) more playable games for the platform based on prototypes and pl
 **Phase 5:**  
 Creating user based login and user data capture.
 
-**Phase 6:** 
+**Phase 6:**  
 Develop (1-2) more playable games for the platform
 
 ## Development Timeline 
