@@ -1,7 +1,7 @@
 Hash Tag You’re It is a fun bluffing game where players need to use convincing rhetorical language to craft tweets using real hashtag campaigns.
 
 ## Learning Goals 
-this bluffing game will help students learn more about real hashtag campaigns(their context, structure, and purpose) and how to rhetorically craft a 140 character limiting statement that is affective in conveying the message of the campaign purpose. 
+By manipulating hashtags and exploring their meanings, students will learn about real hashtag campaigns for marketing or activism (their context, structure, and purpose) and how to rhetorically craft a 140 character limited statement to effectively convey the message of the campaign, or subvert it for a new purpose. 
 
 ## Game Development Progress
 **1/21/16**
