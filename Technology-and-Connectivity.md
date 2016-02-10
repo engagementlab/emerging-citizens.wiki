@@ -16,11 +16,17 @@ In terms of priority, I have outlined what the design team hopes to achieve in o
 Dev team can assume all UI/UX function has been meticulously wireframed and gameplay iterations have passed paper prototype testing with target audience. Phase priority and timeline will be outlined and scoped by Dev team, and is subject to change based on their evaluation. Producer will adjust MVP specs and timeline based on dev suggestions.
  
 Phase 1: Fully developing (1) game to playable functionality with client/web portal connection.
+
 Phase 2: Creating an archive system that allows for classroom/session level content capture (all content created per play session) with that data being publicly view able by anyone navigating to the general web presence. 
+
 Phase 3: Developing UI and web page for game (1) content data 
+
 Phase 4: Developing (1-2) more playable games for the platform based on prototypes and playtest feedback 
+
 Phase 5: Creating user based login and user data capture.
+
 Phase 6: Develop (1-2) more playable games for the platform
+
 ## Development Timeline 
 
 ## Labor and Time
