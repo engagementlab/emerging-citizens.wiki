@@ -1,7 +1,7 @@
 Based on the popular NPR game show Wait, Wait Don't Tell Me, Wait, Wait Don't Tell MEME is a investigative bluffing game that teaches players how to quickly fact check image based viral content. 
 
 ## Learning Goals 
-Students will learn how to fact check image based memes through discussion and research as well as learn how to create their own memes that might fool others into believing their lies. This will help them analyze and practice pointing our faulty information encountered online. 
+This game puts students in the role of conversation-shapers by tasking them to create memes about cultural and political issues through playful acts of creation. They will then learn to parse content for media messages, intent, and impact by ranking the created memes by various measures including political spectrum, tone, intention, and "truthfulness" 
 
 ## Game Development Progress 
 **1/21/16:**
