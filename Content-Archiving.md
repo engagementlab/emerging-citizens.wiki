@@ -20,6 +20,8 @@ The meme galleries are indexed by topic (e.g. Donald Trump, Gun Violence). Click
 
 If for some reason the class used the same topic twice (for example, they played enough times that they ran out of topics), list the topic multiple times.
 
+Nice To Have: A share button for FB and Twitter on each Meme that links back to Emerging Citizens.
+
 **Wikipedia Paths**
 
 The game should archive all the wikipedia paths created by players. You should be able to view these in galleries on a page devoted to WikiGeeks. When you click "See How Players Navigated," it takes you to a list of schools organized by state. Click a school to see the classes. Click a class to see their WikiGeeks galleries.
