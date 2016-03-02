@@ -34,6 +34,9 @@ Citizen Z is a video production campaign game where teams create a persuasive vi
 At the end of 30 minutes, all teams present their videos to the class. Then, using secret ballot, everyone must vote to take action (kill all zombies or concentrate on a cure). Votes are based on whose videos were the most persuasive.   
 Afterwards, all the videos can be posted to twitter with #CitizenZ
 
+###[Cotent Archiving](https://github.com/engagementgamelab/emerging-citizens/wiki/Content-Archiving)
+All content created by players is archived by the system and available publicly on the web for classroom or entertainment use.
+
 ### Other Game Ideas and Brainstorming
 
 **Media Agenda Telephone**
