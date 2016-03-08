@@ -11,7 +11,7 @@ This section outlines our technical specifications and resources needed to launc
 ## [Product Management Timeline](https://github.com/engagementgamelab/emerging-citizens/wiki/Product-Management-Timeline)
 This section details a loose milestone based timeline that coordinates design and development in order to keep on track of the project.  
 
-## Design and UI
+## [Design and UI](https://github.com/engagementgamelab/emerging-citizens/wiki/Design-and-UI)
 This section will outline the requirements needed for the branding and graphic design elements of the platform. This will include an asset list, mood board, and design statement.
 [Here is a link to our current wireframe set. Does not include brand or design, just user experience flow](https://drive.google.com/open?id=0B2iJJeD7RJtgclZPbXBrXzQ5aVU)
 
