@@ -3,6 +3,10 @@ Hash Tag You’re It is a fun bluffing game where players need to read real twee
 ## Learning Goals 
 By manipulating hashtags and exploring their meanings, students will learn how to craft interesting and rhetorically purposeful hashtags for marketing or activism (their context, structure, and purpose) and how to think critically about twitter campaigns. 
 
+## User Flow 
+
+[Click here to see a user flow of the game](https://drive.google.com/open?id=0B2iJJeD7RJtgQWlGc2k5Qkd6OEE)
+
 ## Content
 A repository of hashtags with linked tweets that can be used as content in the game.
 
