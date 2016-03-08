@@ -3,14 +3,25 @@ Hash Tag You’re It is a fun bluffing game where players need to read real twee
 ## Learning Goals 
 By manipulating hashtags and exploring their meanings, students will learn how to craft interesting and rhetorically purposeful hashtags for marketing or activism (their context, structure, and purpose) and how to think critically about twitter campaigns. 
 
-## Game Development Progress
+## Content
+A repository of tweets associated with specific hashtag campaigns 
 
-**2/23/16**
-Playtests and iterations have produced a final design.
+#### Hashtags
 
-**1/21/16**
-
-We have created the concept and structured out a way to paper prototype this version of Hash Tag You're it. We still need to work on the concrete learning goals and playtest to see where we need to improve the game. I also want to think about how this game can catalogue and archive the content generated in the game to live as a product, for both the real hashtags and the fake ones. Basically I want something to grow and live from the instanced play sessions. 
+*#YesAllWomen
+#BlackLivesMatter
+#GamerGate (or #StopGamerGate)
+#IfTheyGunnedMeDown
+#WhyIStayed
+#Kony2012
+#BringBackOurGirls
+#MyNYPD
+#ICantBreathe
+#WeAreHere
+#Ferguson
+#StandwithPP
+#JusticeforTrayvon
+#NotYourAsianSidekick
 
 ## Setup and Materials (paper prototype)
 **Materials:**
@@ -19,7 +30,7 @@ We have created the concept and structured out a way to paper prototype this ver
 * 5 pens
 * Timer
 * At least 5 players
-* collection of popular and real hashtags ("#YesAllWomen, #BlackLivesMatter, #GamerGate (or #StopGamerGate), #IfTheyGunnedMeDown, #WhyIStayed, #Kony2012, #BringBackOurGirls, #MyNYPD, #ICantBreathe, #WeAreHere, #Ferguson, #StandwithPP, #JusticeforTrayvon, #NotYourAsianSidekick")
+* collection of popular and real hashtags ("")
 
 **Setup:**
 > Give 5 blank cards to each player.
@@ -35,12 +46,15 @@ We have created the concept and structured out a way to paper prototype this ver
 > Everyone then votes for the hashtag they think is real.
 
 **Scoring:**
+Players get 10 points if they guess the right hashtag
+Players get 5 points if someone guesses their made up hashtag
+Players get 10 points if they actually wrote down the real hashtag during setup
 
-> Players get 10 points if they guess the right hashtag
-> Players get 5 points if someone guesses their made up hashtag
-> Players get 10 points if they actually wrote down the real hashtag during setup
+## Game Development Progress
 
+**2/23/16**
+Playtests and iterations have produced a final design.
 
+**1/21/16**
 
-
-
+We have created the concept and structured out a way to paper prototype this version of Hash Tag You're it. We still need to work on the concrete learning goals and playtest to see where we need to improve the game. I also want to think about how this game can catalogue and archive the content generated in the game to live as a product, for both the real hashtags and the fake ones. Basically I want something to grow and live from the instanced play sessions. 
