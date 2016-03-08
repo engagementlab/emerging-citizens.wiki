@@ -46,7 +46,7 @@ Drive Folder separated into sub folders for each round. All players must have ac
 At least 3 players
 
 **Play:**
-> All players get their own laptop and log into drive so they can access the game folder.
+All players get their own laptop and log into drive so they can access the game folder.
 In a separate tab, they should open up Meme Dad
 The Game Master randomly selects a topic card.
 Players get 90 seconds to compose a meme about that topic using Meme Dad. The meme the write can take any form. 
