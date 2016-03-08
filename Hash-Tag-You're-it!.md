@@ -38,17 +38,10 @@ etc..
 * collection of popular and real hashtags ("")
 
 **Setup:**
-> Give 5 blank cards to each player.
-> Give Pen/Pencil to each player
-> Make sure all players can see the screen where the tweets will be revealed
+Give 5 blank cards to each player.Give Pen/Pencil to each player. Make sure all players can see the screen where the tweets will be revealed
 
 **Round 1:**
-> Reveal one of the tweets at random (blank, no hash tag) 
-> Everyone invents and writes down a hashtag they think goes with the tweet.
-> After 30 seconds, Game Master collects all the hashtags
-> The Game Master digitizes them into a doc
-> The Game Master reveals all the fake hashtags and the real one
-> Everyone then votes for the hashtag they think is real.
+Reveal one of the tweets at random (blank, no hash tag). Everyone invents and writes down a hashtag they think goes with the tweet. After 30 seconds, Game Master collects all the hashtags. The Game Master digitizes them into a doc. The Game Master reveals all the fake hashtags and the real one.Everyone then votes for the hashtag they think is real.
 
 **Scoring:**
 Players get 10 points if they guess the right hashtag
