@@ -4,8 +4,9 @@ Wait, Wait MEME ME is a creative meme generation game that asks players to visua
 This game puts students in the role of conversation-shapers by tasking them to create memes about cultural and political issues through playful acts of creation. They will then learn to use the form of the meme to create commentary and understand how viral content through comedic form can shape media discourse. Through voting on each meme's potential impact using various measures, students will further understand how to read the rhetorical language of memes and increase  their ability to participate in conversation. 
 
 ## User Flow 
+All players compete by making a meme for the round's topic by selecting a blank meme from the database and typing in their own top and bottom text. they must submit their meme in 90-120 seconds. All memes are then sent to the system and anonymously revealed to the players. Players then vote on other's based on revealed qualifiers, such as "what meme is the funniest" or "what meme is the most liberal" etc. The players then select which meme they thought was best described by the qualifier. Players may discuss the memes, but cannot identify themselves as author, and players may NOT vote for themselves. Players get 1 point per opponent who selected their meme. Repeat this process for 5 rounds. Player with the most points at the end of the game wins.
 
-[Click here for a PDF download of user flow](https://drive.google.com/open?id=0B2iJJeD7RJtgRERSX2JyOVlZLXM)
+[Click here to see a visual user flow of the game](https://drive.google.com/open?id=0B2iJJeD7RJtgRERSX2JyOVlZLXM)
 
 
 ## Content 
