@@ -5,23 +5,23 @@
 
 ###Labor And Team
 * Johnny: 
-> development management, primarily focused on backend development (at least 25 hrs/wk)
+> development management, primarily focused on backend development
 > 19 weeks/25-30 hours per week/ 570 hours total
 
 * Jay: 
-> primary focus will be front-end development (back-loaded for last ~10 weeks, part-time)
+> primary focus will be front-end development
 > 10 weeks/10-15 hours per week/150 hours total
 
 * Sarah: 
-> dev and QA (100%  utilized for most of the timeline), with as much NodeJS backend work as possible
+> dev and QA, with as much NodeJS backend work as possible
 > 18 weeks/7 hours per week/126 hours total 
 
 * Erica: 
-> dev and QA (100%  utilized for most of the timeline), with as much NodeJS backend work as possible
+> dev and QA, with as much NodeJS backend work as possible
 > 18 weeks/9 hours per week/162 hours total 
 
 * Jordan: 
-> Product Management, Creative production lead, curriculum and product runway development 
+> Product Management, creative production lead, curriculum and product runway development 
 > 19 weeks/15-20 hours per week/380 hours total
 
 * Aidan: 
