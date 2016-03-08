@@ -4,11 +4,12 @@ Hash Tag You’re It is a fun bluffing game where players need to read real twee
 By manipulating hashtags and exploring their meanings, students will learn how to craft interesting and rhetorically purposeful hashtags for marketing or activism (their context, structure, and purpose) and how to think critically about twitter campaigns. 
 
 ## Content
-A repository of tweets associated with specific hashtag campaigns 
-
-#### Hashtags
+A repository of hashtags with linked tweets that can be used as content in the game.
 
 * #YesAllWomen
+- Link to Tweet 1 
+- Link to Tweet 2
+etc..
 * #BlackLivesMatter
 * #GamerGate (or #StopGamerGate)
 * #IfTheyGunnedMeDown
