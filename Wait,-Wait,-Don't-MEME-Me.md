@@ -3,6 +3,10 @@ Based on the popular NPR game show Wait, Wait Don't Tell Me, Wait, Wait Don't Te
 ## Learning Goals 
 This game puts students in the role of conversation-shapers by tasking them to create memes about cultural and political issues through playful acts of creation. They will then learn to use the form of the meme to create commentary and understand how viral content through comedic form can shape media discourse. Through voting on each meme's potential impact using various measures, students will further understand how to read the rhetorical language of memes and increase  their ability to participate in conversation. 
 
+## User Flow 
+
+[Click here for a PDF download of user flow](https://drive.google.com/open?id=0B2iJJeD7RJtgRERSX2JyOVlZLXM)
+
 ## Game Development Progress 
 **2/22/16:**
 Iteration has produced a "final" design.
@@ -15,35 +19,42 @@ Should there be a way to have individual voting? Either on the side or as a bonu
 **1.21.16**
 What if instead of the "did you know" memes, we use real political cartoons, and each team would get a blank one to fill in their own caption and submit to the pool. Then, each team needs to select the real published caption image. Same rules apply in terms of points in fooling/guessing the real one. This would make it less about using "objective facts" and more about engaging with political discourse, and using visual literacy to understand why they would make that caption.  
 
+## Content 
+We will need to create a repository that contains relevant and tested "topics" and "Descriptors"  
 
-## Setup and Materials (paper prototype)
+#### Topics  
+ These can be any topic that a meme would be likely to be written about.
+* Donald Trump
+* Bernie Sanders
+* Gun Violence
+* White Privilege
+* Feminism
+* Jared From Subway
+* President Obama
+* LGBT Issues
+* Vaccinations
+* GMO Foods
+
+#### Descriptors
+ These can be any words that could describe a meme.
+* Most Liberal
+* Most Conservative
+* Most Offensive
+* Funniest
+* Saddest
+* Smartest
+* Most Thought-Provoking
+* Most Ridiculous
+* Truesest
+* Most Serious
+
+## Paper Prototype Setup and Play
 
 1 Laptop per player
 Drive Folder separated into sub folders for each round. All players must have access to the drive folder.
 10 “Topic” cards. These can be any topic that a meme would be likely to be written about.
-Donald Trump
-Bernie Sanders
-Gun Violence
-White Privilege
-Feminism
-Jared From Subway
-President Obama
-LGBT Issues
-Vaccinations
-GMO Foods
 10 “Descriptor” cards. These can be any words that could describe a meme. 
-Most Liberal
-Most Conservative
-Most Offensive
-Funniest
-Saddest
-Smartest
-Most Thought-Provoking
-Most Ridiculous
-Truest
-Most Serious
 At least 3 players
-
 
 **Play:**
 > All players get their own laptop and log into drive so they can access the game folder.
@@ -60,7 +71,3 @@ Players get 1 point per opponent who selected their meme
 Then discuss 
 Repeat this process for 5 rounds. 
 Player with the most points at the end of the game wind.
-
-
-##Digital Prototype Version 
-I wonder if we can use something like this in this game to help them create their own memes? Maybe its not about giving them the image, but giving them the FACT or truth statement, and then creating the meme themselves? [Meme generator](http://memedad.com/) 
