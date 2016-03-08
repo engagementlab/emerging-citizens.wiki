@@ -16,8 +16,11 @@ _Emerging Citizens_ Small logo/icon
 
 Color Palette
 1-2 Fonts Selection
+
 _Wait, Wait Don't Meme Me_ Full Logo
+
 _Wait, Wait Don't Meme Me_ Small Logo/icon
+
 
 #### Hashtag You're It!
 
