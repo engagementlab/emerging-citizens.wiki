@@ -10,18 +10,18 @@ A repository of tweets associated with specific hashtag campaigns
 
 * #YesAllWomen
 * #BlackLivesMatter
-#GamerGate (or #StopGamerGate)
-#IfTheyGunnedMeDown
-#WhyIStayed
-#Kony2012
-#BringBackOurGirls
-#MyNYPD
-#ICantBreathe
-#WeAreHere
-#Ferguson
-#StandwithPP
-#JusticeforTrayvon
-#NotYourAsianSidekick
+* #GamerGate (or #StopGamerGate)
+* #IfTheyGunnedMeDown
+* #WhyIStayed
+* #Kony2012
+* #BringBackOurGirls
+* #MyNYPD
+* #ICantBreathe
+* #WeAreHere
+* #Ferguson
+* #StandwithPP
+* #JusticeforTrayvon
+* #NotYourAsianSidekick
 
 ## Setup and Materials (paper prototype)
 **Materials:**
