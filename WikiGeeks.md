@@ -50,7 +50,7 @@ A repository of topic headings along with destination pages. These are pages tha
 * Terms of Service
 * Edward Snowden
 
-## Papaer Prototype Setup and Materials
+## Paper Prototype Setup and Materials
 
 **Materials:**
 
