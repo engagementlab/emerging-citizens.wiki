@@ -4,12 +4,12 @@
 #### Total Weeks: 19 weeks
 
 ###Labor And Team
-* Johnny: 
-> development management, primarily focused on backend development
-> 19 weeks/25-30 hours per week/ 570 hours total
+Johnny: 
+* development management, primarily focused on backend development
+* 19 weeks/25-30 hours per week/ 570 hours total
 
-* Jay: 
-> primary focus will be front-end development
+Jay: 
+* primary focus will be front-end development
 > 10 weeks/10-15 hours per week/150 hours total
 
 * Sarah: 
