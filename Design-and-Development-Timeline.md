@@ -1,9 +1,8 @@
-## Timeline
+This section outlines our projected timeline and labor division. 
 
-### February 29 - July 18
-#### Total Weeks: 19 weeks
 
-###Labor And Team
+##Labor And Team
+
 Johnny: 
 * development management, primarily focused on backend development
 * 19 weeks/25-30 hours per week/ 570 hours total
@@ -28,7 +27,10 @@ Aidan:
 * Branding and graphic design for digital platform. All web/vector graphic based. 
 * 6 weeks/15-20 hours per week/120 hours total
 
-### Timeline 
+## Timeline 
+
+February 29 - July 18
+Total Weeks: 19 weeks
 
 Phase 1: Application Architecture (finalizing tech stack, team workflow, basic prototyping): 1-2 weeks (Feb 29 - March 14)
 > This milestone would provide a concrete product management structure, clear goals going into development, and the final tech stack ready for game development.(Johnny 30hr/wk, assistants 80% usage) 
