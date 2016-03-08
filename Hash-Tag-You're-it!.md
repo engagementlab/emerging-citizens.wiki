@@ -8,8 +8,8 @@ A repository of tweets associated with specific hashtag campaigns
 
 #### Hashtags
 
-*#YesAllWomen
-#BlackLivesMatter
+* #YesAllWomen
+* #BlackLivesMatter
 #GamerGate (or #StopGamerGate)
 #IfTheyGunnedMeDown
 #WhyIStayed
