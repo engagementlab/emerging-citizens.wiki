@@ -16,7 +16,7 @@ This section will outline the requirements needed for the branding and graphic d
 [Here is a link to our current wireframe set. Does not include brand or design, just user experience flow](https://drive.google.com/open?id=0B2iJJeD7RJtgclZPbXBrXzQ5aVU)
 
 ##[Content Archiving](https://github.com/engagementgamelab/emerging-citizens/wiki/Content-Archiving)
-This section outlines our apporach to providing users with access to content created in the game. This system will allow for teachers and students to review and compare achievements and content across sessions, classrooms, schools, cities, and states. Though a preliminary system will be in place at launch, much of this system will be relegated to a version that requires further funding.
+This section outlines our approach to providing users with access to content created in the game. This system will allow for teachers and students to review and compare achievements and content across sessions, classrooms, schools, cities, and states. Though a preliminary system will be in place at launch, much of this system will be relegated to a version that requires further funding.
 
 ## Game List
 Because Emerging Citizens is composed of self contained digital games, below is a list of all games and their descriptions. Clicking on the title of the game will take you to the game design document for each self contained game. The three games below are considered to be the final versions that will be developed for the initial platform launch. 
