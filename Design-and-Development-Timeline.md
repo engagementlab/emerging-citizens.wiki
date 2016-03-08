@@ -3,6 +3,14 @@
 ### February 29 - July 18
 #### Total Weeks: 19 weeks
 
+###Labor And Team
+* Johnny: 19 weeks/25-30 hours per week/ 570 hours total
+* Jay: 10 weeks/10-15 hours per week/150 hours total
+* Sarah: 18 weeks/7 hours per week/126 hours total 
+* Erica: 18 weeks/9 hours per week/162 hours total 
+* Jordan: 19 weeks/15-20 hours per week/380 hours total
+* Designer(Aidan?): 6 weeks/15-20 hours per week/120 hours total
+
 Phase 1: Application Architecture (finalizing tech stack, team workflow, basic prototyping): 1-2 weeks (Feb 29 - March 14)
 > This milestone would provide a concrete product management structure, clear goals going into development, and the final tech stack ready for game development.(Johnny 30hr/wk, assistants 80% usage) 
 
