@@ -11,8 +11,10 @@ This section outlines our technical specifications and resources needed to launc
 ## [Product Management Timeline](https://github.com/engagementgamelab/emerging-citizens/wiki/Product-Management-Timeline)
 This section details a loose milestone based timeline that coordinates design and development in order to keep on track of the project.  
 
-## Wireframes and Assets
-[Here is a link to our current wireframe set. Does not include brand or design, just user experience flow ](https://drive.google.com/open?id=0B2iJJeD7RJtgclZPbXBrXzQ5aVU)
+## Design and UI
+This section will outline the requirements needed for the branding and graphic design elements of the platform. This will include an asset list, mood board, and design statement.
+[Here is a link to our current wireframe set. Does not include brand or design, just user experience flow](https://drive.google.com/open?id=0B2iJJeD7RJtgclZPbXBrXzQ5aVU)
+
 
 ##[Content Archiving](https://github.com/engagementgamelab/emerging-citizens/wiki/Content-Archiving)
 This section outlines our apporach to providing users with access to content created in the game. This system will allow for teachers and students to review and compare achievements and content across sessions, classrooms, schools, cities, and states. Though a preliminary system will be in place at launch, much of this system will be relegated to a version that requires further funding.
