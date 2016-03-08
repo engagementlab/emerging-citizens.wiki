@@ -5,7 +5,9 @@ By manipulating hashtags and exploring their meanings, students will learn how t
 
 ## User Flow 
 
-[Click here to see a user flow of the game](https://drive.google.com/open?id=0B2iJJeD7RJtgQWlGc2k5Qkd6OEE)
+All players are given a tweet culled from popular trending topics in the media space, but without the real hashtag. Players then compose the best possible hashtag for that tweet that they think would fool other players into thinking their hashtag is a real campaign from that tweet. Then players see all contributed hashtags anonymously, including the real one, and everybody attempts to guess which hashtag is the real hashtag that goes with that tweet. Players who guess the right hashtag get a point and each player who selects a false hashtag, that author gets that many points per selected (ie. I wrote a misleading hashtag and 3 people selected it. I won three points). They game progresses three-five rounds and the one with the most points at the in is IT!
+
+[Click here to see a visual user flow of the game](https://drive.google.com/open?id=0B2iJJeD7RJtgQWlGc2k5Qkd6OEE)
 
 ## Content
 A repository of hashtags with linked tweets that can be used as content in the game.
