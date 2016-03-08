@@ -16,25 +16,3 @@ Ideally there would also be a login system for both the client and the user, all
 In terms of priority, I have outlined what the design team hopes to achieve in order of priority. Reaching Phase 1 with fully functional UI and (closed) public ready access is what the design team considers an MVP, while reaching phase 4 would be considered public launch ready. These are large milestones which will then be broken down further to capture specific design/dev. goals through Agile based weekly sprints. Phase 5-6 is only considered based on longer term timeline/funding. 
 
 Dev team can assume all UI/UX function has been meticulously wireframed and gameplay iterations have passed paper prototype testing with target audience. Phase priority and timeline will be outlined and scoped by Dev team, and is subject to change based on their evaluation. Producer will adjust MVP specs and timeline based on dev suggestions.
- 
-**Phase 1:**    
- Fully developing (1) game to playable functionality with client/web portal connection.
-
-**Phase 2:**      
- Creating an archive system that allows for classroom/session level content capture (all content created per play session) with that data being publicly view able by anyone navigating to the general web presence. 
-
-**Phase 3:**
- Developing UI and web page for game (1) content data 
-
-**Phase 4:**  
- Developing (1-2) more playable games for the platform based on prototypes and playtest feedback 
-
-**Phase 5:**  
- Creating user based login and user data capture.
-
-**Phase 6:**  
- Develop (1-2) more playable games for the platform
-
-## Development Timeline 
-
-## Labor and Time
