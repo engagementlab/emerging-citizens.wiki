@@ -25,7 +25,7 @@ Because Emerging Citizens is composed of self contained digital games, below is 
 > For 4-10 players   
 _Wait, Wait Don't MEME ME_ is a creative meme generation game that asks players to visually contextualize and express large cultural topics by making memes and voting on them in a simple "apples to apples-like" party game.
 
-### [Hashtag You're it!](https://github.com/engagementgamelab/emerging-citizens/wiki/Hash-Tag-You're-it!)
+### [Hashtag You're it!](https://github.com/engagementgamelab/emerging-citizens/wiki/Hashtag-You're-it!)
 > For 4-10 players   
 _Hashtag You’re It!_ is a fun bluffing game where players need to read real tweets from real hashtag campaigns and attempt to fool other players by crafting convincing hashtags of their own. 
 
