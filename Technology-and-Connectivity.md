@@ -30,7 +30,7 @@ The larger effort of this application’s development cycle will lie in the back
 * FamousEngine (for animation/presentation work) 
 * PhoneGap or Cordova (for mobile app support)
 
-## Backend/server-side:
+**Backend/server-side:**
 * NodeJS
 * Socket.io
 * Engagement Lab API (maybe?)
