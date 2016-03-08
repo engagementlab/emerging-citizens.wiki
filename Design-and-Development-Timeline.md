@@ -10,23 +10,23 @@ Johnny:
 
 Jay: 
 * primary focus will be front-end development
-> 10 weeks/10-15 hours per week/150 hours total
+* 10 weeks/10-15 hours per week/150 hours total
 
-* Sarah: 
-> dev and QA, with as much NodeJS backend work as possible
-> 18 weeks/7 hours per week/126 hours total 
+Sarah: 
+* dev and QA, with as much NodeJS backend work as possible
+* 18 weeks/7 hours per week/126 hours total 
 
-* Erica: 
-> dev and QA, with as much NodeJS backend work as possible
-> 18 weeks/9 hours per week/162 hours total 
+Erica: 
+* dev and QA, with as much NodeJS backend work as possible
+* 18 weeks/9 hours per week/162 hours total 
 
-* Jordan: 
-> Product Management, creative production lead, curriculum and product runway development 
-> 19 weeks/15-20 hours per week/380 hours total
+Jordan: 
+* Product Management, creative production lead, curriculum and product runway development 
+* 19 weeks/15-20 hours per week/380 hours total
 
-* Aidan: 
-> Branding and graphic design for digital platform. All web/vector graphic based. 
-> 6 weeks/15-20 hours per week/120 hours total
+Aidan: 
+* Branding and graphic design for digital platform. All web/vector graphic based. 
+* 6 weeks/15-20 hours per week/120 hours total
 
 Phase 1: Application Architecture (finalizing tech stack, team workflow, basic prototyping): 1-2 weeks (Feb 29 - March 14)
 > This milestone would provide a concrete product management structure, clear goals going into development, and the final tech stack ready for game development.(Johnny 30hr/wk, assistants 80% usage) 
