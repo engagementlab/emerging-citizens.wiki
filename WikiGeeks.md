@@ -6,7 +6,9 @@ This game tests a broad cross section of knowledge, especially knowing how diffe
 
 ## User Flow 
 
-[Click here for a PDF download of the User Experience/flow](https://drive.google.com/open?id=0B2iJJeD7RJtgNjkwSTF0M1FRZlE)
+To start the round, a random card is drawn, and the topic is announced (e.g. Civic History). All players individually navigate to any page on Wikipedia they want. This page becomes their Start Page for the round. They should choose their Start Page based on its likelihood to have good connections to other pages in the sphere of the topic. Once everyone has navigated to a page of their choice, the Destination Page (e.g. Berlin Wall) is revealed. Players now must navigate to the Destination Page using only links embedded within articles. They may not search or use any sidebar navigation. players are ranked according to who got to the end goal first, second, and third. Once third place spot is fulfilled or the timer is up, the round is over. The game then shows the 1st, 2nd, and 3rd place persons pathway from their starting point through to the their end goal. Scores are then awarded. First place earns a number of points equal to the number of players in the game times 100. Second place earns 100 points less than that, and Third earns 100 less than second. No points are awarded for those who fail to rank or run out of time. The next round begins by revealing a new topic, and play is the same round to round Game ends after 4-6 rounds. Player with the most points wins.
+
+[Click here to see a visual user flow of the game](https://drive.google.com/open?id=0B2iJJeD7RJtgNjkwSTF0M1FRZlE)
 
 ## Content 
 
