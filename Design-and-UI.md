@@ -8,33 +8,30 @@ Below is a first take on art assets needed for the design of the platform/games.
 #### Main Platform / Website
 
 Color Palette
-1-2 Fonts Selection
+* * 1-2 Fonts Selection
 _Emerging Citizens_ Full Logo 
 _Emerging Citizens_ Small logo/icon
 
 #### Wait, Wait Don't Meme Me
 
 Color Palette
-1-2 Fonts Selection
-
-_Wait, Wait Don't Meme Me_ Full Logo
-
-_Wait, Wait Don't Meme Me_ Small Logo/icon
-
+* 1-2 Fonts Selection
+* _Wait, Wait Don't Meme Me_ Full Logo
+* _Wait, Wait Don't Meme Me_ Small Logo/icon
 
 #### Hashtag You're It!
 
 Color Palette
-1-2 Fonts Selection
-_Hashtag You're It!_ Full Logo
-_Hashtag You're It!_ Small Logo/icon
+* 1-2 Fonts Selection
+* _Hashtag You're It!_ Full Logo
+* _Hashtag You're It!_ Small Logo/icon
 
 #### WikiGeeks
 
-Color Palette
-1-2 Fonts Selection
-_WikiGeeks_ Full Logo 
-_WikiGeeks_ Small logo/icon
+* Color Palette
+* 1-2 Fonts Selection
+* _WikiGeeks_ Full Logo 
+* _WikiGeeks_ Small logo/icon
 
 
 ## Mood Board 
