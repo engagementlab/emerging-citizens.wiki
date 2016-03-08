@@ -28,6 +28,8 @@ Aidan:
 * Branding and graphic design for digital platform. All web/vector graphic based. 
 * 6 weeks/15-20 hours per week/120 hours total
 
+### Timeline 
+
 Phase 1: Application Architecture (finalizing tech stack, team workflow, basic prototyping): 1-2 weeks (Feb 29 - March 14)
 > This milestone would provide a concrete product management structure, clear goals going into development, and the final tech stack ready for game development.(Johnny 30hr/wk, assistants 80% usage) 
 
