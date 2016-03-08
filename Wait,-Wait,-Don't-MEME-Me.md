@@ -1,4 +1,4 @@
-Based on the popular NPR game show Wait, Wait Don't Tell Me, Wait, Wait Don't Tell MEME is a investigative bluffing game that teaches players how to quickly fact check image based viral content. 
+Wait, Wait MEME ME is a creative meme generation game that asks players to visually contextualize and express large cultural topics by making memes and voting on them in a simple "apples to apples-like" party game. 
 
 ## Learning Goals 
 This game puts students in the role of conversation-shapers by tasking them to create memes about cultural and political issues through playful acts of creation. They will then learn to use the form of the meme to create commentary and understand how viral content through comedic form can shape media discourse. Through voting on each meme's potential impact using various measures, students will further understand how to read the rhetorical language of memes and increase  their ability to participate in conversation. 
