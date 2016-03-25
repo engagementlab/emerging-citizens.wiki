@@ -30,6 +30,15 @@ etc..
 * #JusticeforTrayvon
 * #NotYourAsianSidekick
 
+### Content "Buckets"
+*Grassroots Advocacy (#BLM, #YesAllWomen)
+*Political Messaging (#FeelTheBern, #MakeAmericaGreatAgain, #YasHillary)
+*Marketing Campaign (#TGIT, #DoveRealBeauty, #MarvelHalloween, #ShareTheForce)
+*Consciousness Raising (#YesAllWomen, #DoveRealBeauty, #NotYourAsianSidekick)
+*Games/Memes (#TBT, #MarvelHalloween)
+*News/Events (#SB1070, #JeSuisCharlie, #SXSW)
+
+
 ## Setup and Materials (paper prototype)
 **Materials:**
 * Screenshots of at least 5 tweets in Drive with hashtags
