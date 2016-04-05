@@ -11,7 +11,7 @@ deltaDNA-https://deltadna.com/ --Free under 10k MAUs, REST-based API, allows for
 ### Shareable Data Dashboards
 _These seem unsuitable for EC, generally limited to inter-organization dashboard sharing, limit users to 5-20 dashboards_
 
-Dashzen--Free, browser-based customizable dashboards. Dashzen features functionality to share dashboards, and to control permissions on shared dashboards.
+Dashzen--https://www.dashzen.com/- Free, browser-based customizable dashboards. Dashzen features functionality to share dashboards, and to control permissions on shared dashboards.
 ### Javascript Libraries for Data Viz
 https://d3js.org/ - Data Driven Documents -- Free, Binds data to HTML DOM, and then allows transformations to visualizations of that data.
 
