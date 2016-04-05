@@ -5,9 +5,9 @@ All content should be indexed first by which Game it's from, and then by City, S
 ## Possible Analytics Platforms/Front-facing Data Dashboards
 ### Game Analytics Platforms
 
-GameAnalytics--Free, REST-based API, has slick visualization tools but it isn't clear if they're embeddable, features raw data export.
+GameAnalytics-http://www.gameanalytics.com--Free, REST-based API, has slick visualization tools but it isn't clear if they're embeddable, features raw data export.
 
-deltaDNA--Free under 10k MAUs, REST-based API, allows for customizable dashboard but isn't clear if they're embeddable, advertises API-level direct access/open-environment for connecting analytics tools to database.
+deltaDNA-https://deltadna.com/--Free under 10k MAUs, REST-based API, allows for customizable dashboard but isn't clear if they're embeddable, advertises API-level direct access/open-environment for connecting analytics tools to database.
 ### Shareable Data Dashboards
 _These seem unsuitable for EC, generally limited to inter-organization dashboard sharing, limit users to 5-20 dashboards_
 
