@@ -14,6 +14,7 @@ _These seem unsuitable for EC, generally limited to inter-organization dashboard
 Dashzen--Free, browser-based customizable dashboards. Dashzen features functionality to share dashboards, and to control permissions on shared dashboards.
 ### Javascript Libraries for Data Viz
 https://d3js.org/ - Data Driven Documents -- Free, Binds data to HTML DOM, and then allows transformations to visualizations of that data.
+
 http://www.highcharts.com/ - HighCharts-- JS library for dynamic charts/graphs, $600/free for Educational, oriented on numeric data/mapping.
 
 ### User Flow
