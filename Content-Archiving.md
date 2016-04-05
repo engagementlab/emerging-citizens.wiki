@@ -2,6 +2,15 @@ Emerging Citizens will ideally host a content archive on its website where anyon
 
 All content should be indexed first by which Game it's from, and then by City, School (State?) and Class. Teachers should have the ability to write a short tagline for their school or class (e.g. Boston English is an urban public school with 1,200 students. Ms. Lippy's class is cool.)
 
+## Possible Analytics Platforms/Front-facing Data Dashboards
+### Game Analytics Platforms
+
+GameAnalytics--Free, REST-based API, has slick visualization tools but it isn't clear if they're embeddable, features raw data export.
+
+deltaDNA--Free under 10k MAUs, REST-based API, allows for customizable dashboard but isn't clear if they're embeddable, advertises API-level direct access/open-environment for connecting analytics tools to database.
+### Shareable Data Dashboards
+Dashzen--Free, browser-based customizable dashboards. Dashzen features functionality to share dashboards, and to control permissions on shared dashboards.
+
 ### User Flow
 
 Teacher creates a class account. A teacher can create as many class account as they wish. 
