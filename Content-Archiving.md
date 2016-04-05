@@ -9,7 +9,11 @@ GameAnalytics--Free, REST-based API, has slick visualization tools but it isn't 
 
 deltaDNA--Free under 10k MAUs, REST-based API, allows for customizable dashboard but isn't clear if they're embeddable, advertises API-level direct access/open-environment for connecting analytics tools to database.
 ### Shareable Data Dashboards
+_These seem unsuitable for EC, generally limited to inter-organization dashboard sharing, limit users to 5-20 dashboards_
 Dashzen--Free, browser-based customizable dashboards. Dashzen features functionality to share dashboards, and to control permissions on shared dashboards.
+### Javascript Libraries for Data Viz
+https://d3js.org/ - Data Driven Documents -- Free, Binds data to HTML DOM, and then allows transformations to visualizations of that data.
+http://www.highcharts.com/ - HighCharts-- JS library for dynamic charts/graphs, $600/free for Educational, oriented on numeric data/mapping.
 
 ### User Flow
 
