@@ -3,6 +3,8 @@ This page details the specifications for design and implementation of animation 
 
 All animation will stem from one of four methods, listed here with its corresponding GSAP method/function.
 
+[Link to GSAP documentation](http://greensock.com/docs/#/HTML5/GSAP/TweenMax/)
+
 ## Animation Methods
 
 ### Translation/Sliding
