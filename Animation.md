@@ -9,7 +9,7 @@ Translation/Sliding-- Slides the graphic along the X or Y axes.
 
 **TweenMax.to(obj, 1, {left:100})**  
 
-             ^   ^      ^
-       Object  Speed  Var/value to change 
+                 ^   ^      ^
+          Object  Speed  Var/value to change 
 
 **TweenMax.from** and **TweenMax.fromTo** can also be used for translation, but are based on the object's origin rather than destination.
