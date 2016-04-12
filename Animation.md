@@ -7,9 +7,7 @@ All animation will stem from one of four methods, listed here with its correspon
 
 Translation/Sliding-- Slides the graphic along the X or Y axes. 
 
-**TweenMax.to(obj, 1, {left:100})**
-
-***
+**TweenMax.to(obj, 1, {left:100})**  
 
              ^   ^      ^
        Object  Speed  Var/value to change 
