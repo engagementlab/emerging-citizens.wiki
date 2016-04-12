@@ -16,3 +16,6 @@ Slides the graphic along the X or Y axes.
           Object  Speed  Var/value to change 
 
 **TweenMax.from** and **TweenMax.fromTo** can also be used for translation, but are based on the object's origin rather than destination.
+
+### Scale
+Resizes objects bigger or larger, in EC this will be used to create objects on-screen, by having them scale up from nothing to full-size in their final position. 
