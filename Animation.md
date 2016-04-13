@@ -32,7 +32,7 @@ http://codepen.io/GreenSock/pen/QwmegN?editors=001
 (Note: At least for now, this should be understood as applying specifically to Hashtag, You're It)
 
 ### Player Panels
-Players in the game are represented by the names they enter displayed on sliding panels (the only exception is when player votes are revealed at the end of the round), which are highlighted in the image below.  
+Players in the game are represented by the names they enter, displayed on sliding panels (the only exception is when player votes are revealed at the end of the round), which are highlighted in the image below.  
 ![Highlighted Player Panels](https://i.imgur.com/95XVPsE.png)  
 These panels should always be connected to a border of the screen, and first appear by sliding in from that side of the screen, and exit by sliding back towards its origin point. This establishes a visual persistence for the player, giving them the sense that their avatar never disappears from the game even if it has slid off-screen. When multiple panels are entering the screen, they should alternate sides of the screen they enter from so one side doesn't appear too 'heavy'.  
 
@@ -45,3 +45,10 @@ Instruction panels should be anchored to both sides of the screen as a way to dr
 When players are actively in the process of writing their fake hashtags, they can keep track of the time left by a centrally-composed clock, highlighted below.  
 ![Clock Element](https://i.imgur.com/hj6cb8m.png)  
 The clock should be drawn on-screen by scaling up from its origin point such that it appears to grow out of nothing. This will appear in keeping with the rest of the animation design, but will be less visually-heavy/eye-catching as the more important instruction panels. With the more central composition of the clock, a slide-in would be too distracting and look awkward. 
+
+### Vote Options/Actual Votes
+Because both vote options (shown below)  
+![Vote Options](https://i.imgur.com/hUMsdr0.png)  
+and actual player votes (shown below)  
+![Actual Player Votes](https://i.imgur.com/AJqP861.png)  
+are centrally-composed, they will scale-up from their origin point when they appear on-screen, similar to the clock. This will also help to visually distinguish the representations of actual players from the votes that they decided to make. 
