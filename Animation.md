@@ -18,9 +18,7 @@ Slides the graphic along the X or Y axes.
 **TweenMax.from** and **TweenMax.fromTo** can also be used for translation, but are based on the object's origin rather than destination.
 
 ### Scale
-Resizes objects bigger or larger, in EC this will be used to create objects on-screen, by having them scale up from nothing to full-size in their final position. 
+Resizes objects bigger or larger, in EC this will be used to create objects on-screen, by having them scale up from nothing to full-size in their final position. This requires the CSSPlugin that accompanies TweenMax, and using the css object in TweenMax.to's Var/value parameter, in the form of css:{scaleX: , scaleY: }
 
 ### Bounce
-All Translation/Scale effects should be accompanied by a Bounce effect at the end of the animation, where the animation extends beyond its final position for a few moments before snapping back to it.
-
-This is accessed from the Bounce. object, which is inserted in the Variable parameter in TweenMax.To. The Bounce.easeOut function is closest to the effect that we're looking for. 
+All Translation/Scale effects should be accompanied by a Bounce effect at the end of the animation, where the animation extends beyond its final position for a few moments before snapping back to it. This is accessed from the Bounce. object, which is inserted in the Variable parameter in TweenMax.To. The Bounce.easeOut function is closest to the effect that we're looking for. 
