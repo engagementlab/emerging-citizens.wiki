@@ -27,3 +27,10 @@ All Translation/Scale effects should be accompanied by a Bounce effect at the en
 When tweets (and possibly other text content) are presented to players, the actual body of the tweet will be revealed through an effect of the characters being typed in front of them. GSAP doesn't have an out-of-the-box function to achieve this effect, but refer to these two links for a script that accomplishes it.  
 http://greensock.com/forums/topic/11361-typewriter-effect/
 http://codepen.io/GreenSock/pen/QwmegN?editors=001
+
+## Design Logic
+(Note: At least for now, this should be understood as applying specifically to Hashtag, You're It)
+
+### Player Panels
+Players in the game are represented by the names they enter displayed on sliding panels (the only exception is when player votes are revealed at the end of the round), which are highlighted in the image below.
+![Highlighted Player Names](http://i.imgur.com/95XVPsE.png)
