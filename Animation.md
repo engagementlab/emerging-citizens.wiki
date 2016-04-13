@@ -33,5 +33,5 @@ http://codepen.io/GreenSock/pen/QwmegN?editors=001
 
 ### Player Panels
 Players in the game are represented by the names they enter displayed on sliding panels (the only exception is when player votes are revealed at the end of the round), which are highlighted in the image below.  
-![Highlighted Player Names](http://imgur.com/95XVPsE)  
+![Highlighted Player Panels](http://imgur.com/95XVPsE)
 These panels should always be connected to a border of the screen, and first appear by sliding in from that side of the screen, and exit by sliding back towards its origin point. This establishes a visual persistence for the player, giving them the sense that their avatar never disappears from the game even if it has slid off-screen. When multiple panels are entering the screen, they should alternate sides of the screen they enter from so one side doesn't appear too 'heavy'. 
