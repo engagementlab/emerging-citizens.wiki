@@ -39,4 +39,9 @@ These panels should always be connected to a border of the screen, and first app
 ### Instruction Panels
 Instructions to players in HTYI are presented in a very similar style as players--text is contained in panels that slide in from sides of the screen. Examples of these bars are highlighted in the image below.  
 ![Instruction Panes](https://i.imgur.com/uL6Fwjz.png)  
-Instruction panels should be anchored to both sides of the screen as a way to draw more attention to them--no other visual assets fill the screen in this way. Similar to the player panes, if multiple panes are being drawn on-screen, they should originate from alternating sides of the screen. 
+Instruction panels should be anchored to both sides of the screen as a way to draw more attention to them--no other visual assets fill the screen in this way. Similar to the player panes, if multiple panes are being drawn on-screen, they should originate from alternating sides of the screen.  
+
+### Clock/Timekeeping Element  
+When players are actively in the process of writing their fake hashtags, they can keep track of the time left by a centrally-composed clock, highlighted below.  
+![Clock Element](https://i.imgur.com/hj6cb8m.png)  
+The clock should be drawn on-screen by scaling up from its origin point such that it appears to grow out of nothing. This will appear in keeping with the rest of the animation design, but will be less visually-heavy/eye-catching as the more important instruction panels. With the more central composition of the clock, a slide-in would be too distracting and look awkward. 
