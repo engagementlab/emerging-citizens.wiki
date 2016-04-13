@@ -22,3 +22,8 @@ Resizes objects bigger or larger, in EC this will be used to create objects on-s
 
 ### Bounce
 All Translation/Scale effects should be accompanied by a Bounce effect at the end of the animation, where the animation extends beyond its final position for a few moments before snapping back to it. This is accessed from the Bounce. object, which is inserted in the Variable parameter in TweenMax.To. The Bounce.easeOut function is closest to the effect that we're looking for. 
+
+### Character Typing/"Typewriter" Effect
+When tweets (and possibly other text content) are presented to players, the actual body of the tweet will be revealed through an effect of the characters being typed in front of them. GSAP doesn't have an out-of-the-box function to achieve this effect, but refer to these two links for a script that accomplishes it.
+http://greensock.com/forums/topic/11361-typewriter-effect/
+http://codepen.io/GreenSock/pen/QwmegN?editors=001
