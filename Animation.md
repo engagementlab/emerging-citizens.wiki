@@ -34,4 +34,9 @@ http://codepen.io/GreenSock/pen/QwmegN?editors=001
 ### Player Panels
 Players in the game are represented by the names they enter displayed on sliding panels (the only exception is when player votes are revealed at the end of the round), which are highlighted in the image below.  
 ![Highlighted Player Panels](https://i.imgur.com/95XVPsE.png)  
-These panels should always be connected to a border of the screen, and first appear by sliding in from that side of the screen, and exit by sliding back towards its origin point. This establishes a visual persistence for the player, giving them the sense that their avatar never disappears from the game even if it has slid off-screen. When multiple panels are entering the screen, they should alternate sides of the screen they enter from so one side doesn't appear too 'heavy'. 
+These panels should always be connected to a border of the screen, and first appear by sliding in from that side of the screen, and exit by sliding back towards its origin point. This establishes a visual persistence for the player, giving them the sense that their avatar never disappears from the game even if it has slid off-screen. When multiple panels are entering the screen, they should alternate sides of the screen they enter from so one side doesn't appear too 'heavy'.  
+
+### Instruction Panels
+Instructions to players in HTYI are presented in a very similar style as players--text is contained in panels that slide in from sides of the screen. Examples of these bars are highlighted in the image below.  
+![Instruction Panes](https://i.imgur.com/uL6Fwjz.png)  
+Instruction panels should be anchored to both sides of the screen as a way to draw more attention to them--no other visual assets fill the screen in this way. Similar to the player panes, if multiple panes are being drawn on-screen, they should originate from alternating sides of the screen. 
