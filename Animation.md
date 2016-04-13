@@ -33,4 +33,5 @@ http://codepen.io/GreenSock/pen/QwmegN?editors=001
 
 ### Player Panels
 Players in the game are represented by the names they enter displayed on sliding panels (the only exception is when player votes are revealed at the end of the round), which are highlighted in the image below.  
-![Highlighted Player Names](http://i.imgur.com/95XVPsE.png)
+![Highlighted Player Names](http://i.imgur.com/95XVPsE.png)  
+These panels should always be connected to a border of the screen, and first appear by sliding in from that side of the screen. 
