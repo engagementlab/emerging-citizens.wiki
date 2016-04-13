@@ -52,3 +52,8 @@ Because both vote options (shown below)
 and actual player votes (shown below)  
 ![Actual Player Votes](https://i.imgur.com/AJqP861.png)  
 are centrally-composed, they will scale-up from their origin point when they appear on-screen, similar to the clock. This will also help to visually distinguish the representations of actual players from the votes that they decided to make. 
+
+### Tweets  
+The tweet panel will incorporate two separate animation methods depending on the component of the tweet being displayed. First, the frame, including the profile picture, Name, Twitter Handle, and timestamp will scale in from its origin point like votes or the clock. After the frame is in place, the actual body text of the tweet (highlighted for example below) should display via the character-typing animation effect.  
+![Tweets](https://i.imgur.com/nuYDE1Z.png)  
+This will help to visually highlight the focal point of the tweet--the actual content--adding to the sense that real people created the tweet in front of the players, and emphasizes its timeliness.
