@@ -62,6 +62,10 @@ This will help to visually highlight the focal point of the tweet--the actual co
 ### Bounce Text
 This text will "bounce" letter by letter from left to right. While some letters are going up, the ones that have gone up will go back down. This will repeat for waiting text but only happen once to introduce text. When introducing text, it will also type itself in at the same time.
 
+I imagine this would be a combination of typing text and bouncing text. But that might not be possible without splitting things up by character? Which might cost money??? I'm not entirely sure, this will have to be looked into more, and if it's not possible, find another method to replace it. Perhaps just regular typing things on.
+
+http://greensock.com/SplitText
+
 ### Letter Scramble
 Every time a room code is in a lobby, the different letters and numbers involved in the code will "scramble" in by quickly displaying other random letters and numbers before stopping on the final ones.
 
