@@ -76,3 +76,5 @@ http://greensock.com/docs/#/HTML5/GSAP/Plugins/DrawSVGPlugin/
 There are certain animation effects that can be used depending on what the mockups end up looking like.
 
 One possible effect could be to introduce objects as desaturated and have them saturate over a short period of time. This will add an animation effect that is subtle and not too busy.
+
+http://greensock.com/docs/#/HTML5/GSAP/Plugins/ColorPropsPlugin/
