@@ -67,6 +67,7 @@ Every time a room code is in a lobby, the different letters and numbers involved
 
 ### Draw On Effect
 Things draw themselves onto the screen. For example, a checkmark would draw itself on like somebody was actually drawing a checkmark.
+http://greensock.com/docs/#/HTML5/GSAP/Plugins/DrawSVGPlugin/
 
 ### Extra Animations
 There are certain animation effects that can be used depending on what the mockups end up looking like.
