@@ -58,3 +58,17 @@ are centrally-composed, they will scale-up from their origin point when they app
 The tweet panel will incorporate two separate animation methods depending on the component of the tweet being displayed. First, the frame, including the profile picture, Name, Twitter Handle, and timestamp will scale in from its origin point like votes or the clock. After the frame is in place, the actual body text of the tweet (highlighted for example below) should display via the character-typing animation effect.  
 ![Tweets](https://i.imgur.com/nuYDE1Z.png)  
 This will help to visually highlight the focal point of the tweet--the actual content--adding to the sense that real people created the tweet in front of the players, and emphasizes its timeliness.
+
+### Bounce Text
+This text will "bounce" letter by letter from left to right. While some letters are going up, the ones that have gone up will go back down. This will repeat for waiting text but only happen once to introduce text. When introducing text, it will also type itself in at the same time.
+
+### Letter Scramble
+Every time a room code is in a lobby, the different letters and numbers involved in the code will "scramble" in by quickly displaying other random letters and numbers before stopping on the final ones.
+
+### Draw On Effect
+Things draw themselves onto the screen. For example, a checkmark would draw itself on like somebody was actually drawing a checkmark.
+
+### Extra Animations
+There are certain animation effects that can be used depending on what the mockups end up looking like.
+
+One possible effect could be to introduce objects as desaturated and have them saturate over a short period of time. This will add an animation effect that is subtle and not too busy.
