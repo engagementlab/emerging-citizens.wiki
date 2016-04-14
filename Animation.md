@@ -79,6 +79,8 @@ http://greensock.com/docs/#/HTML5/GSAP/Plugins/DrawSVGPlugin/
 ### Extra Animations
 There are certain animation effects that can be used depending on what the mockups end up looking like.
 
-One possible effect could be to introduce objects as desaturated and have them saturate over a short period of time. This will add an animation effect that is subtle and not too busy.
+* One possible effect could be to introduce objects as desaturated and have them saturate over a short period of time. This will add an animation effect that is subtle and not too busy.
 
 http://greensock.com/docs/#/HTML5/GSAP/Plugins/ColorPropsPlugin/
+
+* If things have borders, they could possibly draw themselves on and around the things they are bordering, whether that's a square, rectangle, circle, etc. This might make things too busy but it's a possibility.
