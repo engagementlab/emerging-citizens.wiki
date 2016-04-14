@@ -1,4 +1,4 @@
-````## Overview
+## Overview
 This page details the specifications for design and implementation of animation in Emerging Citizens.
 
 All animation will stem from one of four methods, listed here with its corresponding GSAP method/function.
