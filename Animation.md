@@ -64,6 +64,7 @@ This text will "bounce" letter by letter from left to right. While some letters 
 
 ### Letter Scramble
 Every time a room code is in a lobby, the different letters and numbers involved in the code will "scramble" in by quickly displaying other random letters and numbers before stopping on the final ones.
+http://greensock.com/docs/#/HTML5/GSAP/Plugins/ScrambleTextPlugin/
 
 ### Draw On Effect
 Things draw themselves onto the screen. For example, a checkmark would draw itself on like somebody was actually drawing a checkmark.
