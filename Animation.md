@@ -76,6 +76,10 @@ Things draw themselves onto the screen. For example, a checkmark would draw itse
 
 http://greensock.com/docs/#/HTML5/GSAP/Plugins/DrawSVGPlugin/
 
+### Page Transitions
+Requires more research, but attached are code snippets with different possible transition methods.
+http://codepen.io/JoostKiens/pen/LExggp
+
 ### Extra Animations
 There are certain animation effects that can be used depending on what the mockups end up looking like.
 
