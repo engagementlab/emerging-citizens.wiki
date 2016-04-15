@@ -77,7 +77,7 @@ Things draw themselves onto the screen. For example, a checkmark would draw itse
 http://greensock.com/docs/#/HTML5/GSAP/Plugins/DrawSVGPlugin/
 
 ### Page Transitions
-Requires more research, but attached are code snippets with different possible transition methods.
+Requires more research, but attached are code snippets with different possible transition methods. GSAP can handle the actual animation/transitions, but then Ajax or HTML5's history.pushState would need to be used to access a different HTML page without reloading the URL.  
 http://codepen.io/JoostKiens/pen/LExggp
 
 ### Extra Animations
