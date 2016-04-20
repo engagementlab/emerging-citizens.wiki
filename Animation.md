@@ -88,6 +88,12 @@ The tweet panel will incorporate two separate animation methods depending on the
 ![Tweets](https://i.imgur.com/nuYDE1Z.png)  
 This will help to visually highlight the focal point of the tweet--the actual content--adding to the sense that real people created the tweet in front of the players, and emphasizes its timeliness.
 
+### Real Hashtag Reveal
+
+Instead of a blue highlight, perhaps the real hashtag on this screen is surrounded by animated lines that wiggle back and forth, kind of matching the style of the background. The effect would be similar to when children draw suns, but animated.
+
+![](http://i.imgur.com/6KAjUwK.png)
+
 ## Design Logic (WikiGeeks)
 
 ### Typewriter Effect
