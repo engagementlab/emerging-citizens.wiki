@@ -41,6 +41,25 @@ Requires more research, but attached are code snippets with different possible t
 
 http://codepen.io/JoostKiens/pen/LExggp
 
+### Character Typing/"Typewriter" Effect
+When tweets (and possibly other text content) are presented to players, the actual body of the tweet will be revealed through an effect of the characters being typed in front of them. GSAP doesn't have an out-of-the-box function to achieve this effect, but refer to these two links for a script that accomplishes it.  
+
+http://greensock.com/forums/topic/11361-typewriter-effect/
+http://codepen.io/GreenSock/pen/QwmegN?editors=001
+
+### Score Counter
+When scores are displayed, have them count up to the score from 0. This will be done quickly but provides a cool effect. Fibbage adds steps where the text grows large and turns white as it counts to emphasize the counting, but I'm not sure if I want to copy Fibbage completely. It's a nice effect though.
+
+### Draw On Effect
+Things draw themselves onto the screen. For example, a checkmark would draw itself on like somebody was actually drawing a checkmark.
+
+http://greensock.com/docs/#/HTML5/GSAP/Plugins/DrawSVGPlugin/
+
+### Waiting Screens
+When screens with text are waiting, if they end with ..., have the typewriter effect rewrite them over and over in a loop to signify waiting.
+
+If it doesn't' have a ... at the end, perhaps have the text bounce effect happen every five seconds or so.
+
 ## Design Logic (Hashtag, You're It)
 
 ### Player Panels
@@ -72,18 +91,16 @@ This will help to visually highlight the focal point of the tweet--the actual co
 
 ## Design Logic (WikiGeeks)
 
-### Character Typing/"Typewriter" Effect
-When tweets (and possibly other text content) are presented to players, the actual body of the tweet will be revealed through an effect of the characters being typed in front of them. GSAP doesn't have an out-of-the-box function to achieve this effect, but refer to these two links for a script that accomplishes it.  
+### Typewriter Effect
+Use this for description/context boxes/topics. Don't use this for things that are too long.
 
-http://greensock.com/forums/topic/11361-typewriter-effect/
-http://codepen.io/GreenSock/pen/QwmegN?editors=001
+### Opacity
+Have images fade in, kinda like how a polaroid camera would work.
+
+### Drop-Down Effect
+When WikiGeeks is showing the connections of the articles, have the articles drop down from underneath the previous ones. The lines connecting them will then draw themselves in using the Draw On Effect.
 
 ## Design Logic (Wait, Wait, Don't MEME Me)
-
-### Draw On Effect
-Things draw themselves onto the screen. For example, a checkmark would draw itself on like somebody was actually drawing a checkmark.
-
-http://greensock.com/docs/#/HTML5/GSAP/Plugins/DrawSVGPlugin/
 
 ### Character Typing/"Typewriter" Effect (Mostly for WikiGeeks and Wait, Wait, Don't MEME Me)
 When tweets (and possibly other text content) are presented to players, the actual body of the tweet will be revealed through an effect of the characters being typed in front of them. GSAP doesn't have an out-of-the-box function to achieve this effect, but refer to these two links for a script that accomplishes it.  
