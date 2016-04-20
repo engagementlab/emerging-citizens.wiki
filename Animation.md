@@ -34,6 +34,18 @@ Every time a room code is in a lobby, the different letters and numbers involved
 
 http://greensock.com/docs/#/HTML5/GSAP/Plugins/ScrambleTextPlugin/
 
+### Bounce Text
+This text will "bounce" letter by letter from left to right. While some letters are going up, the ones that have gone up will go back down. This will repeat for waiting text but only happen once to introduce text. When introducing text, it will also type itself in at the same time.
+
+I imagine this would be a combination of typing text and bouncing text. But that might not be possible without splitting things up by character? Which might cost money??? I'm not entirely sure, this will have to be looked into more, and if it's not possible, find another method to replace it. Perhaps just regular typing things on.
+
+http://greensock.com/SplitText
+
+### Page Transitions
+Requires more research, but attached are code snippets with different possible transition methods. GSAP can handle the actual animation/transitions, but then Ajax or HTML5's history.pushState would need to be used to access a different HTML page without reloading the URL.  
+
+http://codepen.io/JoostKiens/pen/LExggp
+
 ## Design Logic (Hashtag, You're It)
 
 ### Player Panels
@@ -63,24 +75,15 @@ The tweet panel will incorporate two separate animation methods depending on the
 ![Tweets](https://i.imgur.com/nuYDE1Z.png)  
 This will help to visually highlight the focal point of the tweet--the actual content--adding to the sense that real people created the tweet in front of the players, and emphasizes its timeliness.
 
-### Bounce Text
-This text will "bounce" letter by letter from left to right. While some letters are going up, the ones that have gone up will go back down. This will repeat for waiting text but only happen once to introduce text. When introducing text, it will also type itself in at the same time.
+## Design Logic (WikiGeeks)
+testing
 
-I imagine this would be a combination of typing text and bouncing text. But that might not be possible without splitting things up by character? Which might cost money??? I'm not entirely sure, this will have to be looked into more, and if it's not possible, find another method to replace it. Perhaps just regular typing things on.
-
-http://greensock.com/SplitText
+## Design Logic (Wait, Wait, Don't MEME Me)
 
 ### Draw On Effect
 Things draw themselves onto the screen. For example, a checkmark would draw itself on like somebody was actually drawing a checkmark.
 
 http://greensock.com/docs/#/HTML5/GSAP/Plugins/DrawSVGPlugin/
-
-### Page Transitions
-Requires more research, but attached are code snippets with different possible transition methods. GSAP can handle the actual animation/transitions, but then Ajax or HTML5's history.pushState would need to be used to access a different HTML page without reloading the URL.  
-http://codepen.io/JoostKiens/pen/LExggp
-
-## Design Logic (WikiGeeks)
-testing
 
 ### Extra Animations
 There are certain animation effects that can be used depending on what the mockups end up looking like.
