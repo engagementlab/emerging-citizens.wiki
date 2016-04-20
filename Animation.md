@@ -24,11 +24,6 @@ Resizes objects bigger or larger, in EC this will be used to create objects on-s
 All Translation/Scale effects should be accompanied by a Bounce effect at the end of the animation, where the animation extends beyond its final position for a few moments before snapping back to it. This is accessed from the Bounce. object, which is inserted in the Variable parameter in TweenMax.To. The Bounce.easeOut function is closest to the effect that we're looking for. 
 `TweenMax.to("#scalerbox", 1, {scale:1.5, ease:Elastic.easeOut.config(.5,.1)});`
 
-### Character Typing/"Typewriter" Effect (Mostly for WikiGeeks and Wait, Wait, Don't MEME Me)
-When tweets (and possibly other text content) are presented to players, the actual body of the tweet will be revealed through an effect of the characters being typed in front of them. GSAP doesn't have an out-of-the-box function to achieve this effect, but refer to these two links for a script that accomplishes it.  
-http://greensock.com/forums/topic/11361-typewriter-effect/
-http://codepen.io/GreenSock/pen/QwmegN?editors=001
-
 ### Letter Scramble
 Every time a room code is in a lobby, the different letters and numbers involved in the code will "scramble" in by quickly displaying other random letters and numbers before stopping on the final ones.
 
@@ -76,7 +71,12 @@ The tweet panel will incorporate two separate animation methods depending on the
 This will help to visually highlight the focal point of the tweet--the actual content--adding to the sense that real people created the tweet in front of the players, and emphasizes its timeliness.
 
 ## Design Logic (WikiGeeks)
-testing
+
+### Character Typing/"Typewriter" Effect
+When tweets (and possibly other text content) are presented to players, the actual body of the tweet will be revealed through an effect of the characters being typed in front of them. GSAP doesn't have an out-of-the-box function to achieve this effect, but refer to these two links for a script that accomplishes it.  
+
+http://greensock.com/forums/topic/11361-typewriter-effect/
+http://codepen.io/GreenSock/pen/QwmegN?editors=001
 
 ## Design Logic (Wait, Wait, Don't MEME Me)
 
@@ -84,6 +84,12 @@ testing
 Things draw themselves onto the screen. For example, a checkmark would draw itself on like somebody was actually drawing a checkmark.
 
 http://greensock.com/docs/#/HTML5/GSAP/Plugins/DrawSVGPlugin/
+
+### Character Typing/"Typewriter" Effect (Mostly for WikiGeeks and Wait, Wait, Don't MEME Me)
+When tweets (and possibly other text content) are presented to players, the actual body of the tweet will be revealed through an effect of the characters being typed in front of them. GSAP doesn't have an out-of-the-box function to achieve this effect, but refer to these two links for a script that accomplishes it.  
+
+http://greensock.com/forums/topic/11361-typewriter-effect/
+http://codepen.io/GreenSock/pen/QwmegN?editors=001
 
 ### Extra Animations
 There are certain animation effects that can be used depending on what the mockups end up looking like.
