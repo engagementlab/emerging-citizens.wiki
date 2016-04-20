@@ -102,8 +102,12 @@ When WikiGeeks is showing the connections of the articles, have the articles dro
 
 ## Design Logic (Wait, Wait, Don't MEME Me)
 
-### Character Typing/"Typewriter" Effect (Mostly for WikiGeeks and Wait, Wait, Don't MEME Me)
-When tweets (and possibly other text content) are presented to players, the actual body of the tweet will be revealed through an effect of the characters being typed in front of them. GSAP doesn't have an out-of-the-box function to achieve this effect, but refer to these two links for a script that accomplishes it.  
+### Player Icons
+Each player of WWDM will be randomly assigned a player icon by the system, which will appear by scaling up from its final position. 
+![WWDMM Lobby](http://imgur.com/dEwgjD3)
+
+### Character Typing/"Typewriter" Effect 
+When text is presented to players, the actual body of the tweet will be revealed through an effect of the characters being typed in front of them. GSAP doesn't have an out-of-the-box function to achieve this effect, but refer to these two links for a script that accomplishes it.  
 
 http://greensock.com/forums/topic/11361-typewriter-effect/
 http://codepen.io/GreenSock/pen/QwmegN?editors=001
