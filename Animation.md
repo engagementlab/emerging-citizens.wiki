@@ -90,7 +90,7 @@ This will help to visually highlight the focal point of the tweet--the actual co
 
 ### Real Hashtag Reveal
 
-Instead of a blue highlight, perhaps the real hashtag on this screen is surrounded by animated lines that wiggle back and forth, kind of matching the style of the background. The effect would be similar to when children draw suns, but animated.
+Instead of a blue highlight, perhaps the real hashtag on this screen is surrounded by animated lines that wiggle back and forth, kind of matching the style of the background. The effect would be similar to when children draw suns, but animated. On top of this, we could change the background color of the entire square to the highlight color. This transition would probably be a fade from white to whatever color it ends up being.
 
 ![](http://i.imgur.com/6KAjUwK.png)
 
