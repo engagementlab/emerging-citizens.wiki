@@ -103,8 +103,8 @@ When WikiGeeks is showing the connections of the articles, have the articles dro
 ## Design Logic (Wait, Wait, Don't MEME Me)
 
 ### Player Icons
-Each player of WWDM will be randomly assigned a player icon by the system, which will appear by scaling up from its final position. 
-![WWDMM Lobby](http://imgur.com/dEwgjD3)
+Each player of WWDM will be randomly assigned a player icon by the system, which will appear by scaling up from its final position.  
+![WWDMM Lobby](http://i.imgur.com/dEwgjD3.png)
 
 ### Character Typing/"Typewriter" Effect 
 When text is presented to players, the actual body of the tweet will be revealed through an effect of the characters being typed in front of them. GSAP doesn't have an out-of-the-box function to achieve this effect, but refer to these two links for a script that accomplishes it.  
