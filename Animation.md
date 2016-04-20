@@ -87,4 +87,4 @@ There are certain animation effects that can be used depending on what the mocku
 
 http://greensock.com/docs/#/HTML5/GSAP/Plugins/ColorPropsPlugin/
 
-* If things have borders, they could possibly draw themselves on and around the things they are bordering, whether that's a square, rectangle, circle, etc. This might make things too busy but it's a possibility.
+* If things have borders, they could possibly draw themselves on and around the things they are bordering, whether that's a square, rectangle, circle, etc. This might make things too busy but it's a possibility. It would probably appear after the object has popped up, as an accent animation.
