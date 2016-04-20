@@ -68,9 +68,8 @@ Players in the game are represented by the names they enter, displayed on slidin
 These panels should always be connected to a border of the screen, and first appear by sliding in from that side of the screen, and exit by sliding back towards its origin point. This establishes a visual persistence for the player, giving them the sense that their avatar never disappears from the game even if it has slid off-screen. When multiple panels are entering the screen, they should alternate sides of the screen they enter from so one side doesn't appear too 'heavy'.  
 
 ### Instruction Panels
-Instructions to players in HTYI are presented in a very similar style as players--text is contained in panels that slide in from sides of the screen. Examples of these bars are highlighted in the image below.  
+Instructions to players in HTYI are presented in a very similar style as players--text is contained in panels will scale in, with the text later fading in as an opacity shift. Examples of these bars are highlighted in the image below.  
 ![Instruction Panes](https://i.imgur.com/uL6Fwjz.png)  
-Instruction panels should be anchored to both sides of the screen as a way to draw more attention to them--no other visual assets fill the screen in this way. Similar to the player panes, if multiple panes are being drawn on-screen, they should originate from alternating sides of the screen.  
 
 ### Clock/Timekeeping Element  
 When players are actively in the process of writing their fake hashtags, they can keep track of the time left by a centrally-composed clock, highlighted below.  
@@ -119,6 +118,22 @@ To display the correct score, time, and clicks, they'll count up from zero using
 
 ### Character Typing/"Typewriter" Effect (Mostly for WikiGeeks and Wait, Wait, Don't MEME Me)
 When tweets (and possibly other text content) are presented to players, the actual body of the tweet will be revealed through an effect of the characters being typed in front of them. GSAP doesn't have an out-of-the-box function to achieve this effect, but refer to these two links for a script that accomplishes it.  
+
+http://greensock.com/forums/topic/11361-typewriter-effect/
+http://codepen.io/GreenSock/pen/QwmegN?editors=001
+
+### Player Icons
+Each player of WWDM will be randomly assigned a player icon by the system, which will appear by scaling up from its final position.  
+![WWDMM Lobby](http://i.imgur.com/dEwgjD3.png)
+
+### Instruction Elements
+Panels that hold instructional elements will scale in, with the text fading in afterwards from an opacity shift. 
+
+### Clock/Timekeeping Element  
+When players are actively in the process of creating memes, they can keep track of the time left by a centrally-composed clock. The clock should be drawn on-screen by scaling up from its origin point such that it appears to grow out of nothing. This will appear in keeping with the rest of the animation design, but will be less visually-heavy/eye-catching as the more important instruction panels. With the more central composition of the clock, a slide-in would be too distracting and look awkward. 
+
+### Character Typing/"Typewriter" Effect 
+When text is presented to players, the actual body of the tweet will be revealed through an effect of the characters being typed in front of them. GSAP doesn't have an out-of-the-box function to achieve this effect, but refer to these two links for a script that accomplishes it.  
 
 http://greensock.com/forums/topic/11361-typewriter-effect/
 http://codepen.io/GreenSock/pen/QwmegN?editors=001
