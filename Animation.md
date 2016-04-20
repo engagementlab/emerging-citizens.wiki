@@ -91,7 +91,7 @@ When tweets (and possibly other text content) are presented to players, the actu
 http://greensock.com/forums/topic/11361-typewriter-effect/
 http://codepen.io/GreenSock/pen/QwmegN?editors=001
 
-### Extra Animations
+## Extra Animations
 There are certain animation effects that can be used depending on what the mockups end up looking like.
 
 * One possible effect could be to introduce objects as desaturated and have them saturate over a short period of time. This will add an animation effect that is subtle and not too busy.
