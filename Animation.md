@@ -74,7 +74,9 @@ Instructions to players in HTYI are presented in a very similar style as players
 ### Clock/Timekeeping Element  
 When players are actively in the process of writing their fake hashtags, they can keep track of the time left by a centrally-composed clock, highlighted below.  
 ![Clock Element](https://i.imgur.com/hj6cb8m.png)  
-The clock should be drawn on-screen by scaling up from its origin point such that it appears to grow out of nothing. This will appear in keeping with the rest of the animation design, but will be less visually-heavy/eye-catching as the more important instruction panels. With the more central composition of the clock, a slide-in would be too distracting and look awkward. 
+The clock should be drawn on-screen by scaling up from its origin point such that it appears to grow out of nothing. This will appear in keeping with the rest of the animation design, but will be less visually-heavy/eye-catching as the more important instruction panels. With the more central composition of the clock, a slide-in would be too distracting and look awkward.
+
+For ticking, the sound effect is ticking. Preferably the handle would tick with the sound effect so it might be difficult to sync up. If we can't sync them, then go with a smooth hand motion.
 
 ### Vote Options/Actual Votes
 Because both vote options (shown below)  
@@ -93,6 +95,12 @@ This will help to visually highlight the focal point of the tweet--the actual co
 Instead of a blue highlight, perhaps the real hashtag on this screen is surrounded by animated lines that wiggle back and forth, kind of matching the style of the background. The effect would be similar to when children draw suns, but animated. On top of this, we could change the background color of the entire square to the highlight color. This transition would probably be a fade from white to whatever color it ends up being.
 
 ![](http://i.imgur.com/6KAjUwK.png)
+
+### Final Scoreboard
+
+The lines separating the scores should use the Draw On Effect if they survive the mockup redesign.
+
+![](http://i.imgur.com/Myp89bf.png)
 
 ## Design Logic (WikiGeeks)
 
@@ -154,3 +162,7 @@ There are certain animation effects that can be used depending on what the mocku
 http://greensock.com/docs/#/HTML5/GSAP/Plugins/ColorPropsPlugin/
 
 * If things have borders, they could possibly draw themselves on and around the things they are bordering, whether that's a square, rectangle, circle, etc. This might make things too busy but it's a possibility. It would probably appear after the object has popped up, as an accent animation.
+
+* Since the mockup background has purple lines over it, perhaps there is a 2 or 3 frame animation of them wiggling? This might be too busy but a dynamic background could be cool.
+
+*It would also be interested to either have the outlines of the people wiggle, or to go a step further and have them make different faces sometimes. I imagine this would be a random thing where it'd only be one player at a time and it would happen every other minute or so. This could add some fun to the characters without making it too distracting. The concept behind this is sort of like an idle animation, but since there is no idling in this game, it would just be alternating randomly between the players at random time intervals.
