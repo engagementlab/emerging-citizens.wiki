@@ -110,7 +110,7 @@ The first player row will fade in, and all following rows drop down from underne
 
 The player and its number along with placeholders for score, time, and click will already be there. All placeholder text will be set to zero.
 
-![](http://prntscr.com/aur57y)
+![](http://i.imgur.com/a73TJZo.png)
 
 To display the correct score, time, and clicks, they'll count up from zero using the score counter effect.
 
