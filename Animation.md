@@ -29,6 +29,11 @@ When tweets (and possibly other text content) are presented to players, the actu
 http://greensock.com/forums/topic/11361-typewriter-effect/
 http://codepen.io/GreenSock/pen/QwmegN?editors=001
 
+### Letter Scramble
+Every time a room code is in a lobby, the different letters and numbers involved in the code will "scramble" in by quickly displaying other random letters and numbers before stopping on the final ones.
+
+http://greensock.com/docs/#/HTML5/GSAP/Plugins/ScrambleTextPlugin/
+
 ## Design Logic (Hashtag, You're It)
 
 ### Player Panels
@@ -64,11 +69,6 @@ This text will "bounce" letter by letter from left to right. While some letters 
 I imagine this would be a combination of typing text and bouncing text. But that might not be possible without splitting things up by character? Which might cost money??? I'm not entirely sure, this will have to be looked into more, and if it's not possible, find another method to replace it. Perhaps just regular typing things on.
 
 http://greensock.com/SplitText
-
-### Letter Scramble
-Every time a room code is in a lobby, the different letters and numbers involved in the code will "scramble" in by quickly displaying other random letters and numbers before stopping on the final ones.
-
-http://greensock.com/docs/#/HTML5/GSAP/Plugins/ScrambleTextPlugin/
 
 ### Draw On Effect
 Things draw themselves onto the screen. For example, a checkmark would draw itself on like somebody was actually drawing a checkmark.
