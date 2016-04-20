@@ -24,13 +24,12 @@ Resizes objects bigger or larger, in EC this will be used to create objects on-s
 All Translation/Scale effects should be accompanied by a Bounce effect at the end of the animation, where the animation extends beyond its final position for a few moments before snapping back to it. This is accessed from the Bounce. object, which is inserted in the Variable parameter in TweenMax.To. The Bounce.easeOut function is closest to the effect that we're looking for. 
 `TweenMax.to("#scalerbox", 1, {scale:1.5, ease:Elastic.easeOut.config(.5,.1)});`
 
-### Character Typing/"Typewriter" Effect
+### Character Typing/"Typewriter" Effect (Mostly for WikiGeeks and Wait, Wait, Don't MEME Me)
 When tweets (and possibly other text content) are presented to players, the actual body of the tweet will be revealed through an effect of the characters being typed in front of them. GSAP doesn't have an out-of-the-box function to achieve this effect, but refer to these two links for a script that accomplishes it.  
 http://greensock.com/forums/topic/11361-typewriter-effect/
 http://codepen.io/GreenSock/pen/QwmegN?editors=001
 
-## Design Logic
-(Note: At least for now, this should be understood as applying specifically to Hashtag, You're It)
+## Design Logic (Hashtag, You're It)
 
 ### Player Panels
 Players in the game are represented by the names they enter, displayed on sliding panels (the only exception is when player votes are revealed at the end of the round), which are highlighted in the image below.  
@@ -79,6 +78,9 @@ http://greensock.com/docs/#/HTML5/GSAP/Plugins/DrawSVGPlugin/
 ### Page Transitions
 Requires more research, but attached are code snippets with different possible transition methods. GSAP can handle the actual animation/transitions, but then Ajax or HTML5's history.pushState would need to be used to access a different HTML page without reloading the URL.  
 http://codepen.io/JoostKiens/pen/LExggp
+
+## Design Logic (WikiGeeks)
+testing
 
 ### Extra Animations
 There are certain animation effects that can be used depending on what the mockups end up looking like.
