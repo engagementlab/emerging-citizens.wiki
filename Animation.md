@@ -102,6 +102,10 @@ The lines separating the scores should use the Draw On Effect if they survive th
 
 ![](http://i.imgur.com/Myp89bf.png)
 
+It could also be cool if the triangles on the top rotated in a circle, as if they were a spiky circle, but you can't see the rest of the circle because it's the same color as the board. So it's just the spikes moving.
+
+![](http://i.imgur.com/UBClgjW.png)
+
 ## Design Logic (WikiGeeks)
 
 ### Typewriter Effect
