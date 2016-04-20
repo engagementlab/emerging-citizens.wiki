@@ -99,9 +99,6 @@ Have images fade in, kinda like how a polaroid camera would work.
 ### Drop-Down Effect
 When WikiGeeks is showing the connections of the articles, have the articles drop down from underneath the previous ones. The lines connecting them will then draw themselves in using the Draw On Effect.
 
-###
-
-
 The topic and target article title will slide in from the right (the location they were in the previous screen).
 
 Score, Time, and Clicks will scale in.
@@ -134,6 +131,11 @@ When players are actively in the process of creating memes, they can keep track 
 
 ### Character Typing/"Typewriter" Effect 
 When text is presented to players, the actual body of the tweet will be revealed through an effect of the characters being typed in front of them. GSAP doesn't have an out-of-the-box function to achieve this effect, but refer to these two links for a script that accomplishes it.  
+
+### Scoreboard
+Score, Time, and Clicks will scale in.
+The first player row will fade in, and all following rows drop down from underneath in a cascading manner as if they are layered on top of each other.
+The player and its number along with placeholders for score, time, and click will already be there. All placeholder text will be set to zero.
 
 http://greensock.com/forums/topic/11361-typewriter-effect/
 http://codepen.io/GreenSock/pen/QwmegN?editors=001
