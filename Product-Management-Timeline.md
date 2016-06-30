@@ -70,25 +70,38 @@ At this milestone, WikiGeeks will be front and back-end complete and ready for o
 4 weeks (July 22 - August 19)  
 We will open up access to the production server of WikiGeeks on the official landing page for pubic play. We expect engagement from folks we specifically target through our mailing list, but it will be open to play from anyone. This will allow us to test with a public audience and gain critical feedback on the game, as well as build interest and potential press.
 (Jordan 20hr/wk)  
+
+#### **DEVELOPERS OFF PROJECT FOR THREE WEEKS TO WORK ON @STAKE**
   
-**Build-out for Alpha Version of WWDMM**  
-2 weeks (July 25 - Aug 5)  
+**Build-out for Alpha Version of WWDMM (part 1)**  
+1 week (August 15 - August 19)  
+At this milestone, WWDMM will be entirely designed, animated, and completely playable with close to final content. This will give us a very clear vertical slice of what WWDMM will feel like. This shorter development timeline is possible due to design and basic codebase already created before this milestone begins.
+(Jordan 15-20hr/wk, Johnny 30hr/wk, Aidan 3-5hr/wk, Matt 12hr/wk)  
+
+**JOHNNY ON VACATION IN IRELAND / JORDAN ON VACATION IN SOMEWHERE**
+
+**Build-out for Alpha Version of WWDMM (part 2)**  
+1 week (August 29 - September 2)  
 At this milestone, WWDMM will be entirely designed, animated, and completely playable with close to final content. This will give us a very clear vertical slice of what WWDMM will feel like. This shorter development timeline is possible due to design and basic codebase already created before this milestone begins.
 (Jordan 15-20hr/wk, Johnny 30hr/wk, Aidan 3-5hr/wk, Matt 12hr/wk)  
 
 **Build-out for Open Beta Version of WWDMM**  
-2 weeks (August 8 - August 19)  
+2 weeks (September 5 - September 16)  
 At this milestone, WWDMM will be front and back-end complete and ready for open beta. This entails rigorous QA and sign off by PI/PM before entering Beta. Due to all three games completing Beta, we reach MVP Alpha. (Jordan 10-15hr/wk, Johnny 20-30hr/wk, Aidan 10-15hr/wk, Erica 20hr/wk)  
 
-**Open Beta period for WWDMM*  
-2 weeks (August 22 - September 5)  
-We will open up access to the production server of WWDMM on the official landing page for pubic play. We expect engagement from folks we specifically target through our mailing list, but it will be open to play from anyone. This will allow us to test with a public audience and gain critical feedback on the game, as well as build interest and potential press.
-(Jordan 20hr/wk)
+**Open Beta period for MVP Application**  
+5 weeks (September 19 - October 24)  
+We will open up access to the production server of WWDMM + HTYI + WikiGeeks on the official landing page for pubic play. We expect engagement from folks we specifically target through our mailing list, but it will be open to play from anyone. This will allow us to test with a public audience and gain critical feedback on the game, as well as build interest and potential press.
+(Jordan 20hr/wk)  
 
-**Deploy Final MVP application**  
-5 weeks (August 22 - September 26)  
+**Prepare for Final MVP application**  
+5 weeks (September 12 - October 24)  
 We will take these final weeks to respond to prioritized issues, features, and elements that will help the MVP reach release. The MVP might not have all finished features, but is public facing and solidly available for all to play live and openly anytime. This includes game balancing, further polish, server soak test and production configuration, final QA.
 (Jordan 20-25hr/wk, Johnny 20-25hr/wk, Erica 10-15hr/wk, Aidan 10-15hr/wk)  
+
+**Official 1.0 launch of Emerging Citizens MVP**  
+1 Week (October 24 - 28) 
+Official 1.0 Launch will shoot for October 31 as a major release (with dev. wrapping on Friday October 28), but any additional time for polish and feature implementation would be great :) 
 
 *Frontend "data stories" visualizer will not be accessible to the public, though we will have the ability to capture and record all game content created in the game on the backend with the ability to output said data into a csv for use in other data visualization programs for our own reporting purposes. This is only for internal use.
 
