@@ -43,7 +43,7 @@ At this milestone we will go from inception to completed design doc and concrete
 This milestone would provide a concrete product management structure, clear goals going into development, and the final tech stack ready for game development.
 (Jordan 25hr/wk, Johnny 30hr/wk, assistants 80% usage)  
 
-**Build-out for Alpha version of HTYI**  
+**Build-out for Alpha version of HTYI and Structural Codebase for Application**  
 10 weeks (March 14 - May 18)  
 At this milestone, Hashtag You're It! will be entirely designed, animated, and completely playable. This will give us a very clear vertical slice of what a game will feel like, as well as build a solid codebase which other games will utilize. All three games will have wireframes and visual designs.  
 (Jordan 15-20hr/wk, Johnny 30hr/wk, Aidan 15-20hr/wk, Matt 12hr/wk)  
