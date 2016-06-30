@@ -33,56 +33,62 @@ Paul:
 
 ## Timeline 
 
-Product Design, Prototyping, Playtesting, Iteration
-9 weeks (Jan 13 - March 14)
+**Product Design, Prototyping, Playtesting, Iteration**   
+9 weeks (Jan 13 - March 14)  
 At this milestone we will go from inception to completed design doc and concrete product ideation. All game ideas will have been tested with primary audience, tweaked, and verified in order to emerge with a concrete plan for implementation. Product scope and pitch complete, ready for design + dev.
-(Jordan 25hr/wk, Sam 12hr/wk)
+(Jordan 25hr/wk, Sam 12hr/wk)  
 
-Application Architecture finalizing tech stack, team workflow, basic prototyping)
-2 weeks (Feb 29 - March 14)
+**Application Architecture finalizing tech stack, team workflow, basic prototyping)**  
+2 weeks (Feb 29 - March 14)  
 This milestone would provide a concrete product management structure, clear goals going into development, and the final tech stack ready for game development.
-(Jordan 25hr/wk, Johnny 30hr/wk, assistants 80% usage)
+(Jordan 25hr/wk, Johnny 30hr/wk, assistants 80% usage)  
 
-Build-out for Alpha version of HTYI
-10 weeks (March 14 - May 18)
-At this milestone, Hashtag You're It! will be entirely designed, animated, and completely playable. This will give us a very clear vertical slice of what a game will feel like, as well as build a solid codebase which other games will utilize. All three games will have wireframes and visual designs.
-(Jordan 15-20hr/wk, Johnny 30hr/wk, Aidan 15-20hr/wk, Matt 12hr/wk)
+**Build-out for Alpha version of HTYI**  
+10 weeks (March 14 - May 18)  
+At this milestone, Hashtag You're It! will be entirely designed, animated, and completely playable. This will give us a very clear vertical slice of what a game will feel like, as well as build a solid codebase which other games will utilize. All three games will have wireframes and visual designs.  
+(Jordan 15-20hr/wk, Johnny 30hr/wk, Aidan 15-20hr/wk, Matt 12hr/wk)  
 
-Build-out for Open Beta version of HTYI
-4 weeks (May 23 - June 22)
-The application landing site and HTYI will be front/back-end complete with final testable content ready for open beta. This entails rigorous QA and sign off by PI/PM before entering Beta. All mockups, design, animation, and initial gameplay content for all three games will be complete and ready for development integration. (Jordan 10-15hr/wk, Johnny 20-30hr/wk, Aidan 10-15hr/wk, Erica 20hr/wk)
+**Build-out for Open Beta version of HTYI**  
+4 weeks (May 23 - June 22)  
+The application landing site and HTYI will be front/back-end complete with final testable content ready for open beta. This entails rigorous QA and sign off by PI/PM before entering Beta. All mockups, design, animation, and initial gameplay content for all three games will be complete and ready for development integration. (Jordan 10-15hr/wk, Johnny 20-30hr/wk, Aidan 10-15hr/wk, Erica 20hr/wk)  
 
-Deploy Open Beta for HTYI
-1 week (June 22 - 27)
+**Open Beta Period for HTYI**  
+4 weeks (June 24 - July 22)  
 We will open up access to the production server of HTYI on the official landing page for pubic play. We expect engagement from folks we specifically target through our mailing list, but it will be open to play from anyone. This will allow us to test with a public audience and gain critical feedback on the game, as well as build interest and potential press.
-(Jordan 20hr/wk, Johnny 15hr/wk)
+(Jordan 20hr/wk)  
 
-Build-out for Alpha version of WikiGeeks
-2 weeks (June 27 - July 8)
+**Build-out for Alpha version of WikiGeeks**  
+2 weeks (June 27 - July 8)  
 At this milestone, WikiGeeks will be entirely designed, animated, and completely playable with close to final content. This will give us a very clear vertical slice of what WikiGeeks will feel like. This shorter development timeline is possible due to design and codebase already created before this milestone begins.
-(Jordan 15-20hr/wk, Johnny 30hr/wk, Erica 15hr/wk, Aidan 15-20hr/wk, Matt 12hr/wk)
+(Jordan 15-20hr/wk, Johnny 30hr/wk, Erica 15hr/wk, Aidan 15-20hr/wk, Matt 12hr/wk)  
 
-Build-out for Open Beta version of WikiGeeks
-2 weeks (July 11 - July 22)
-At this milestone, WikiGeeks will be front and back-end complete and ready for open beta. This entails rigorous QA and sign off by PI before entering Beta. (Jordan 10-15hr/wk, Johnny 20-30hr/wk, Erica 15hr/wk, Aidan 3-5hr/wk, )
+**Build-out for Open Beta version of WikiGeeks**  
+2 weeks (July 11 - July 22)  
+At this milestone, WikiGeeks will be front and back-end complete and ready for open beta. This entails rigorous QA and sign off by PI before entering Beta. (Jordan 10-15hr/wk, Johnny 20-30hr/wk, Erica 15hr/wk, Aidan 3-5hr/wk)  
 
-Build-out for Alpha Version of WWDMM
-2 weeks (July 25 - Aug 5)
-At this milestone, WWDMM will be entirely designed, animated, and completely playable with close to final content. This will give us a very clear vertical slice of what WikiGeeks will feel like. This shorter development timeline is possible due to design and basic codebase already created before this milestone begins.
-(Jordan 15-20hr/wk, Johnny 30hr/wk, Aidan 3-5hr/wk, Matt 12hr/wk)
+**Open Beta period for WikiGeeks*  
+4 weeks (July 22 - August 19)  
+We will open up access to the production server of WikiGeeks on the official landing page for pubic play. We expect engagement from folks we specifically target through our mailing list, but it will be open to play from anyone. This will allow us to test with a public audience and gain critical feedback on the game, as well as build interest and potential press.
+(Jordan 20hr/wk)  
+  
+**Build-out for Alpha Version of WWDMM**  
+2 weeks (July 25 - Aug 5)  
+At this milestone, WWDMM will be entirely designed, animated, and completely playable with close to final content. This will give us a very clear vertical slice of what WWDMM will feel like. This shorter development timeline is possible due to design and basic codebase already created before this milestone begins.
+(Jordan 15-20hr/wk, Johnny 30hr/wk, Aidan 3-5hr/wk, Matt 12hr/wk)  
 
-Build-out for Open Beta Version of WWDMM
-2 weeks (August 8 - August 19)
-At this milestone, WWDMM will be front and back-end complete and ready for open beta. This entails rigorous QA and sign off by PI before entering Beta. Due to all three games completing Beta, we reach MVP Alpha. (Jordan 10-15hr/wk, Johnny 20-30hr/wk, Aidan 10-15hr/wk, Erica 20hr/wk)
+**Build-out for Open Beta Version of WWDMM**  
+2 weeks (August 8 - August 19)  
+At this milestone, WWDMM will be front and back-end complete and ready for open beta. This entails rigorous QA and sign off by PI/PM before entering Beta. Due to all three games completing Beta, we reach MVP Alpha. (Jordan 10-15hr/wk, Johnny 20-30hr/wk, Aidan 10-15hr/wk, Erica 20hr/wk)  
 
-Deploy Open Beta for WikiGeeks + WWDMM/MVP Alpha
-1 week (August 22 - August 26)
-We will open up access to the production server of WWDMM and WikiGeeks on the official landing page for pubic play. We expect engagement from folks we specifically target through our mailing list, but it will be open to play from anyone. This will allow us to test with a public audience and gain critical feedback on both games, as well as showcase the general idea of the MVP application.
-(Jordan 20hr/wk, Johnny 15hr/wk)
+**Open Beta period for WWDMM*  
+2 weeks (August 22 - September 5)  
+We will open up access to the production server of WWDMM on the official landing page for pubic play. We expect engagement from folks we specifically target through our mailing list, but it will be open to play from anyone. This will allow us to test with a public audience and gain critical feedback on the game, as well as build interest and potential press.
+(Jordan 20hr/wk)
 
-Deploy Final MVP application
-4 weeks (August 29 - September 23)
-We will take these final weeks to respond to prioritized issues, features, and elements that will help the MVP reach live public access. The MVP might not have all finished features, but is public facing and solidly available for all to play live and openly anytime. This includes game balancing, further polish, server soak test and production configuration, final QA.
+**Deploy Final MVP application**  
+5 weeks (August 22 - September 26)  
+We will take these final weeks to respond to prioritized issues, features, and elements that will help the MVP reach release. The MVP might not have all finished features, but is public facing and solidly available for all to play live and openly anytime. This includes game balancing, further polish, server soak test and production configuration, final QA.
+(Jordan 20-25hr/wk, Johnny 20-25hr/wk, Erica 10-15hr/wk, Aidan 10-15hr/wk)  
 
-Frontend "data stories" visualizer will not be accessible to the public, though we will have the ability to capture and record all game content created in the game on the backend with the ability to output said data into a csv for use in other data visualization programs. This is only for internal use.
-(Jordan 20-25hr/wk, Johnny 20-25hr/wk, Erica 10-15hr/wk)
+*Frontend "data stories" visualizer will not be accessible to the public, though we will have the ability to capture and record all game content created in the game on the backend with the ability to output said data into a csv for use in other data visualization programs for our own reporting purposes. This is only for internal use.
+
