@@ -66,7 +66,7 @@ At this milestone, WikiGeeks will be entirely designed, animated, and completely
 2 weeks (July 11 - July 22)  
 At this milestone, WikiGeeks will be front and back-end complete and ready for open beta. This entails rigorous QA and sign off by PI before entering Beta. (Jordan 10-15hr/wk, Johnny 20-30hr/wk, Erica 15hr/wk, Aidan 3-5hr/wk)  
 
-**Open Beta period for WikiGeeks*  
+**Open Beta period for WikiGeeks**  
 4 weeks (July 22 - August 19)  
 We will open up access to the production server of WikiGeeks on the official landing page for pubic play. We expect engagement from folks we specifically target through our mailing list, but it will be open to play from anyone. This will allow us to test with a public audience and gain critical feedback on the game, as well as build interest and potential press.
 (Jordan 20hr/wk)  
