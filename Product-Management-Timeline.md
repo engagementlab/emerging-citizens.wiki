@@ -95,7 +95,7 @@ We will open up access to the production server of WWDMM + HTYI + WikiGeeks on t
 (Jordan 20hr/wk)  
 
 **Prepare for Final MVP application**  
-5 weeks (September 12 - October 24)  
+5 weeks (September 19 - October 24)  
 We will take these final weeks to respond to prioritized issues, features, and elements that will help the MVP reach release. The MVP might not have all finished features, but is public facing and solidly available for all to play live and openly anytime. This includes game balancing, further polish, server soak test and production configuration, final QA.
 (Jordan 20-25hr/wk, Johnny 20-25hr/wk, Erica 10-15hr/wk, Aidan 10-15hr/wk)  
 
