@@ -5,6 +5,11 @@
 * The platform will be accompanied by activity guides and curriculum materials to help educators connect the games to real-world skill-sets and pressing cultural issues.
 
 ## Microsite and Product Homepage
+Description
+
+###Sitemap Documentation
+
+###Wireframes
 
 ## [Technology and Connectivity](https://github.com/engagementgamelab/emerging-citizens/wiki/Technology-and-Connectivity)
 This section outlines our technical specifications and resources needed to launch an alpha version, a beta version, and a public ready testable version. This includes labor resources, technologies needed to fufill the project objectives, and a critical review of how we will build out the digital platform.   
