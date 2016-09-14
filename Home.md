@@ -20,7 +20,7 @@ This section details a loose milestone based timeline that coordinates design an
 ## [Design and UI](https://github.com/engagementgamelab/emerging-citizens/wiki/Design-and-UI)
 This section will outline the requirements needed for the branding and graphic design elements of the platform. This will include an asset list, mood board, and design statement.
 
-##[Content Archiving](https://github.com/engagementgamelab/emerging-citizens/wiki/Content-Archiving)
+##[Learning Guides][+][Content Archiving](https://github.com/engagementgamelab/emerging-citizens/wiki/Content-Archiving)
 **(UPDATE: This feature is iceboxed)**
 This section outlines our approach to providing users with access to content created in the game. This system will allow for teachers and students to review and compare achievements and content across sessions, classrooms, schools, cities, and states. Though a preliminary system will be in place at launch, much of this system will be relegated to a version that requires further funding.
 
