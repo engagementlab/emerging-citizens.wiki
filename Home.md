@@ -30,21 +30,24 @@ This section outlines our approach to providing users with access to content cre
 Because Emerging Citizens is composed of self contained digital games, below is a list of all games and their descriptions. Clicking on the title of the game will take you to the game design document for each self contained game. The three games below are considered to be the final versions of games produced and released as of 10.24.16
 
 
+## [Wait, Wait Don't MEME ME](https://github.com/engagementgamelab/emerging-citizens/wiki/Wait,-Wait,-Don't-MEME-Me)  
 ![wwdmm](https://res.cloudinary.com/engagement-lab-home/image/upload/f_auto,w_405/v1/emerging-citizens/images/layout/epjcnphtrbvwhg7m8rax.png)
-## [Wait, Wait Don't MEME ME](https://github.com/engagementgamelab/emerging-citizens/wiki/Wait,-Wait,-Don't-MEME-Me)
 > For 2-8 players   
 _Wait, Wait Don't MEME ME_is a meme generation voting game that gives players a topic, asks them to make a meme about that topic, and then vote on which player’s meme best describes the revealed description.
 
+
+## [Hashtag You're it!](https://github.com/engagementgamelab/emerging-citizens/wiki/Hashtag-You're-it!)  
 ![htyi](https://res.cloudinary.com/engagement-lab-home/image/upload/f_auto,w_405/v1/emerging-citizens/images/layout/gj5x5xkiowsb416mpnhe.png)
-## [Hashtag You're it!](https://github.com/engagementgamelab/emerging-citizens/wiki/Hashtag-You're-it!)
 > For 2-8 players   
-_Hashtag You’re It!_ is a twitter based bluffing game where players read real tweets with hidden hashtags, submit their own hashtag to fool other players, and then attempt to select the real hashtag themselves without getting fooled by others.
+_Hashtag You’re It!_ is a twitter based bluffing game where players read real tweets with hidden hashtags, submit their own hashtag to fool other players, and then attempt to select the real hashtag themselves without getting fooled by others.  
 
-![wikigeeks](https://res.cloudinary.com/engagement-lab-home/image/upload/f_auto,w_405/v1/emerging-citizens/images/layout/ic57hfycq7js2u24y0kq.png)
+
 ## [WikiGeeks](https://github.com/engagementgamelab/emerging-citizens/wiki/WikiGeeks)
+![wikigeeks](https://res.cloudinary.com/engagement-lab-home/image/upload/f_auto,w_405/v1/emerging-citizens/images/layout/ic57hfycq7js2u24y0kq.png)
 > For 2-8 players   
-_WikiGeeks_  is a realtime race played within Wikipedia.org that gives players a topic, asks them to choose a starting page, and then race to be the first player to reach a revealed wikipedia page only using hyperlinks.
+_WikiGeeks_  is a realtime race played within Wikipedia.org that gives players a topic, asks them to choose a starting page, and then race to be the first player to reach a revealed wikipedia page only using hyperlinks.  
 
-
+    
+  
 ## [Additional Game Prototypes and Brainstorming](https://github.com/engagementgamelab/emerging-citizens/wiki/Additional-Game-Prototypes-and-Brainstorming)
 This section outlines some additional games and brainstorming we did at the start of this design process. Two of these games have been prototyped, but never passed design sustainability. Other ideas are result of brainstorming, but never reached the prototyping stage.
