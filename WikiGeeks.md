@@ -20,7 +20,7 @@ Designed first prototype of the game and outlined rules of play and materials.
 * At least 2 players
 * 10 “Wiki Page” cards.   
 
-**Setup**
+**Setup**  
 All players have a laptop, and navigate to Wikipedia.org. The Game Master has a deck of topic cards, shuffled.  
 
 **Play**  
