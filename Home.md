@@ -1,3 +1,6 @@
+![Emerging Citizens](https://res.cloudinary.com/engagement-lab-home/image/upload/c_scale,f_auto,w_800/v1477080288/emerging-citizens/images/layout/landing_devices.png)
+
+
 #### [Emerging Citizens](emergingcitizens.org) is a suite of digital multiplayer games that teaches students how to critique and create civic media.  
 
 * A modular, digital platform that allows for self-contained experiences to be played in classrooms, after school programs, and community gatherings.
