@@ -16,6 +16,7 @@ All of our codebase is open source, and you can find our developed [Learning Gam
 This section outlines our technical specifications and resources needed to launch an alpha version, a beta version, and a public ready testable version. This includes labor resources, technologies needed to fufill the project objectives, and a critical review of how we will build out the digital platform.   
 
 ## [Product Management Timeline](https://github.com/engagementgamelab/emerging-citizens/wiki/Product-Management-Timeline)
+### [Emerging Citizens Agile Dev. Board ](https://trello.com/b/615HEEcG/emerging-citizens)
 This section details a loose milestone based timeline that coordinates design and development in order to keep on track of the project.  
 
 ## [Design, Art Direction, and UI](https://github.com/engagementgamelab/emerging-citizens/wiki/Design-and-UI)
@@ -28,15 +29,19 @@ This section outlines our approach to providing users with access to content cre
 ## Game List
 Because Emerging Citizens is composed of self contained digital games, below is a list of all games and their descriptions. Clicking on the title of the game will take you to the game design document for each self contained game. The three games below are considered to be the final versions of games produced and released as of 10.24.16
 
-### [Wait, Wait Don't MEME ME](https://github.com/engagementgamelab/emerging-citizens/wiki/Wait,-Wait,-Don't-MEME-Me)
+
+![wwdmm](https://res.cloudinary.com/engagement-lab-home/image/upload/f_auto,w_405/v1/emerging-citizens/images/layout/epjcnphtrbvwhg7m8rax.png)
+## [Wait, Wait Don't MEME ME](https://github.com/engagementgamelab/emerging-citizens/wiki/Wait,-Wait,-Don't-MEME-Me)
 > For 2-8 players   
 _Wait, Wait Don't MEME ME_is a meme generation voting game that gives players a topic, asks them to make a meme about that topic, and then vote on which player’s meme best describes the revealed description.
 
-### [Hashtag You're it!](https://github.com/engagementgamelab/emerging-citizens/wiki/Hashtag-You're-it!)
+![htyi](https://res.cloudinary.com/engagement-lab-home/image/upload/f_auto,w_405/v1/emerging-citizens/images/layout/gj5x5xkiowsb416mpnhe.png)
+## [Hashtag You're it!](https://github.com/engagementgamelab/emerging-citizens/wiki/Hashtag-You're-it!)
 > For 2-8 players   
 _Hashtag You’re It!_ is a twitter based bluffing game where players read real tweets with hidden hashtags, submit their own hashtag to fool other players, and then attempt to select the real hashtag themselves without getting fooled by others.
 
-### [WikiGeeks](https://github.com/engagementgamelab/emerging-citizens/wiki/WikiGeeks)
+![wikigeeks](https://res.cloudinary.com/engagement-lab-home/image/upload/f_auto,w_405/v1/emerging-citizens/images/layout/ic57hfycq7js2u24y0kq.png)
+## [WikiGeeks](https://github.com/engagementgamelab/emerging-citizens/wiki/WikiGeeks)
 > For 2-8 players   
 _WikiGeeks_  is a realtime race played within Wikipedia.org that gives players a topic, asks them to choose a starting page, and then race to be the first player to reach a revealed wikipedia page only using hyperlinks.
 
