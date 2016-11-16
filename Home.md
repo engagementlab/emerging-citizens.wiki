@@ -31,20 +31,17 @@ Because Emerging Citizens is composed of self contained digital games, below is 
 
 
 # [Wait, Wait Don't MEME ME](https://github.com/engagementgamelab/emerging-citizens/wiki/Wait,-Wait,-Don't-MEME-Me)  
-![wwdmm](https://res.cloudinary.com/engagement-lab-home/image/upload/f_auto,w_405/v1/emerging-citizens/images/layout/epjcnphtrbvwhg7m8rax.png)
-> For 2-8 players   
+![wwdmm](https://res.cloudinary.com/engagement-lab-home/image/upload/f_auto,w_405/v1/emerging-citizens/images/layout/epjcnphtrbvwhg7m8rax.png) 
 _Wait, Wait Don't MEME ME_is a meme generation voting game that gives players a topic, asks them to make a meme about that topic, and then vote on which player’s meme best describes the revealed description.
 
 
 # [Hashtag You're it!](https://github.com/engagementgamelab/emerging-citizens/wiki/Hashtag-You're-it!)  
 ![htyi](https://res.cloudinary.com/engagement-lab-home/image/upload/f_auto,w_405/v1/emerging-citizens/images/layout/gj5x5xkiowsb416mpnhe.png)
-> For 2-8 players   
 _Hashtag You’re It!_ is a twitter based bluffing game where players read real tweets with hidden hashtags, submit their own hashtag to fool other players, and then attempt to select the real hashtag themselves without getting fooled by others.  
 
 
 # [WikiGeeks](https://github.com/engagementgamelab/emerging-citizens/wiki/WikiGeeks)
-![wikigeeks](https://res.cloudinary.com/engagement-lab-home/image/upload/f_auto,w_405/v1/emerging-citizens/images/layout/ic57hfycq7js2u24y0kq.png)
-> For 2-8 players   
+![wikigeeks](https://res.cloudinary.com/engagement-lab-home/image/upload/f_auto,w_405/v1/emerging-citizens/images/layout/ic57hfycq7js2u24y0kq.png)   
 _WikiGeeks_  is a realtime race played within Wikipedia.org that gives players a topic, asks them to choose a starting page, and then race to be the first player to reach a revealed wikipedia page only using hyperlinks.  
 
     
