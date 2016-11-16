@@ -1,4 +1,5 @@
-## [WikiGeeks](https://emergingcitizens.org/about/wikigeeks) is a realtime race played using wikipedia's API where a player receives a topic, chooses a starting article based on that topic, and then races to be the first player to reach a revealed wikipedia page only using hyperlinks.
+## [WikiGeeks](https://emergingcitizens.org/about/wikigeeks)  
+is a realtime race played using wikipedia's API where a player receives a topic, chooses a starting article based on that topic, and then races to be the first player to reach a revealed wikipedia page only using hyperlinks.
 
 [Click here to learn more about Wikigeeks. Live version available to play now ](https://emergingcitizens.org/about/wikigeeks)
 
